@@ -3,11 +3,12 @@
 |-
 | * 13/3/2012 features
 * You may now set up more complex pipelines by qualifying inputs to a module in the xml (or programatically) like this: 
-<syntaxhighlight lang="xml">
+```xml
 <inputstreams>
 <stream>aamod_realign00001.epi</stream>
 </inputstreams>
 </syntaxhighlight>
+```
 Within the module, you may refer to the stream either by its qualified name (useful if there is more than one - say epis from to different stages) or by its abbreviated name (just epi) if there is only one.
 |-
 | * Jan 2012 bugfix
