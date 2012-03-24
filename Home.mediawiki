@@ -67,7 +67,7 @@ aap=aas_addevent(aap,'aamod_firstlevel_model','*','*','VisualStimulus',ons,dur);
 Take a look at other [[New_Features_In_Version_4]]
 
 = Why aa? =
-[[File:brainimg2.jpg|right]] 
+[[File:brainimg2.jpg]] 
 *'''Automatic'''. Virtually automatic analysis: currently up to the end of smoothing using a [[Available_Recipes|typical fMRI recipe]] with minimal coding, and the end of second level statistics with a [[Scripting | little customisation]].
 *'''Flexible control'''. Users new to neuroimaging are directed to what is essential with other settings taking sensible defaults. More experienced users can easily change a range of settings, and advanced users can modify components of the system to change any behaviour.
 *'''Restartable'''. If AA stops for any reason, restarting it will make it begin at the stage where it left off.
