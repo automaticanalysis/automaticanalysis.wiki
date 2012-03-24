@@ -4,27 +4,39 @@
 You must follow these rules
 * In version 4, you should always get inputs using either ''aas_getinputs_bystream'' or ''aas_getimages_bystream'' (for epis). You may, in exceptional circumstances, use file filtering on particular directories, but this should be very general, so that no matter what processing stages have been run previously (e.g., smoothing, or normalization) the script will pick up the right files.
 * Within modules, you should always access settings with
+```matlab
  aap.tasklist.currenttask.settings.[settingname]
+```
 rather than
- aap.tasksettings.(modulename).[settingname]  <<NOT THIS
+```matlab
+ aap.tasksettings.(modulename).[settingname]  %<<NOT THIS
+```
 for two reasons. Most importantly, if there is more than one instance of (modulename) in a tasklist, you won't know which one holds the settings for the current job. Second, aap.tasklist.currenttask can be customised by extraparameters in the tasklist.
 
 * To loop over sessions, use
+```matlab
  for sess=aap.acq_details.selected_sessions
+```
 rather than
+```matlab
  for sess=1:length(aap.acq_details.sessions) <<NOT THIS
+```
 as the user may select a subset of sessions to be executed for a given branch.
 Also, to find the first session, do
+```matlab
  if (sess==aap.acq_details.selected_sessions(1))
-   ...
+   %...
+```
 rather than
+```matlab
  if (sess==1) <<NOT THIS
-   ...
+   %...
+```
 for the same reason
 
 === Optional ===
 * In XML module headers it is more convenient to use
-<syntaxhighlight lang="xml">
+```xml
 <aap>
   <tasklist>
     <currenttask>
@@ -32,10 +44,9 @@ for the same reason
     </currenttask>
   </tasklist>
 </aap>
-</syntaxhighlight>
-
+```
 rather than 
-<syntaxhighlight lang="xml">
+```xml
 <!-- NOT THIS-->
 <aap>
   <tasksettings>
@@ -44,8 +55,7 @@ rather than
     </aamod_[modulename]>
   </tasksettings>
 <aap>
-</syntaxhighlight>
-
+```
 Both syntaxes work, but it is easier to change the name of a module in the former syntax because only the .xml filename must be changed, and not the .xml code itself.
 
 == Matlab code for aa ==
@@ -54,7 +64,7 @@ For aa version 3, you can look at this [http://www.cambridgeneuroimaging.com/aut
 == XML code underlying recipes (aa version 4) ==
 The code for an example recipe, from ''aap_tasklist_typical_fmri.xml'' is shown below. Items can be added to the end of any recipe in your user script with the aas_addtask command, or you may copy and modify the .xml tasklist to fit your particular analysis.
 
-<syntaxhighlight lang="xml">
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <aap>
     <tasklist>
@@ -81,15 +91,13 @@ The code for an example recipe, from ''aap_tasklist_typical_fmri.xml'' is shown 
         </main>
     </tasklist>
 </aap>
-</syntaxhighlight>
-
+```
 
 You can easily modify the Recipe you are using by making a copy of the tasklist and changing it according to your needs, by deleting modules and adding modules of your own. It's as simple as adding some code like this to the recipe between the ''<main>'' and ''</main>'' sections. For instance:
 
-<syntaxhighlight lang="xml">
+```xml
 <module><name>aamod_samplemodule</name></module>
-</syntaxhighlight>
-
+```
 In aa version 4, reordering modules is a simple as reordering the lines in the tasklist. aa will then reconnect the data flow from one module to the next. It is a good idea to check the dependencies displayed by aa when you run your user script, to check the data flow is as you had planned.
 
 ''tobecompleted'' and ''epiprefix'' are no longer used - data flow is determined by the "inputstreams" and "outputstreams" in each modules .xml settings
@@ -145,11 +153,12 @@ Importantly, its name must be identical to the name of your module (e.g. ''aamod
 === Including modules in the User Script ===
 
 In order to include these three extra modules, add the following tasks to the bottom of [[Manual#Setting specific parameters distinct from defaults|section 6]] of your [[Manual#User_Script|user script]]:
-
+```matlab
  analysisname='chromatic';
  myextraparams.stats_suffix=analysisname;
  aap=aas_addtask(aap,['aamod_firstlevel_model_' analysisname],'swar','[previous]',myextraparams);
  aap=aas_addtask(aap,['aamod_firstlevel_contrasts_' analysisname],[],'[previous]',myextraparams);
  aap=aas_addtask(aap,['aamod_secondlevel_model_' analysisname] ,[],'[previous]',myextraparams);
+```
 
 Here we choose to name the analysis ''chromatic'', and we make it call aamod_firstlevel_model_chromatic, etc. Therefore, make sure both your .m and .xml files are called appropriately, and that the name within the xml file is [[#XML Sustomisation|set correctly]]. Happy modelling!
