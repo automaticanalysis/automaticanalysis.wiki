@@ -23,7 +23,7 @@ To add a single type of event, in your user script, add lines like
 
 ```matlab
 aap=aas_addevent(aap,modulename,subject,session,eventname,ons,dur,parametric);
-```
+``` 
  where
   modulename=name of module (e.g.,'aamod_firstlevel_model') for which this event applies
   subject=subject for whom this model applies
