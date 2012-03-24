@@ -195,7 +195,7 @@ A full list of parameters with descriptions is given in [[Manual_Reference#Indiv
 = Changing the settings of a specific module =
 The behaviour of each module is controlled by various settings. The defaults for these are defined in the module's .xml accompanying header. For example, '''aamod_slicetiming''' has the following xml:
 
-<syntaxhighlight lang='xml'>
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <aap>
   <tasksettings>
@@ -215,8 +215,7 @@ The behaviour of each module is controlled by various settings. The defaults for
    </aamod_slicetiming>
   </tasksettings>
 </aap>
-</syntaxhighlight>
-
+```
 
 In aa version 4, these settings can be customised in one of three ways, described in turn below.
 
