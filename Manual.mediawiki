@@ -318,5 +318,3 @@ One way of checking your data is to check through the images dumped in the analy
 |-valign="top"
 |}
 
-----
-[mailto:rhodri.cusack@mrc-cbu.cam.ac.uk Rhodri Cusack], MRC CBU, Cambridge. Thank you to Alejandro Vicente-Grabovetsky, Matthew Brett, Jessica Grahn, Daniel Mitchell, Rik Henson & Matt Davis, who contributed to the code and this manual.
