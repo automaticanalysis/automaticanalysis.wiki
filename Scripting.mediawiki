@@ -50,9 +50,9 @@ rather than
 <!-- NOT THIS-->
 <aap>
   <tasksettings>
-    <aamod_[modulename]>
-      ..
-    </aamod_[modulename]>
+    <aamod_modulename>
+      <!-- .. -->
+    </aamod_modulename>
   </tasksettings>
 <aap>
 ```
