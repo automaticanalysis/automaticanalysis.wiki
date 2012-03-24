@@ -1,7 +1,7 @@
 aa version 4 has a new method for the efficient specification of models and contrasts, which reduces or eliminates the need for Matlab programming.
 
 To analyse fMRI data, a multiple regression model is typically set up for each subject, which tries to explain the pattern of BOLD activity at each voxel by a combination of modelled hemodynamic responses (e.g., to the stimuli, responses, or particular cognitive demands). Specifying the model involves specifying the onset and duration of each of the occurrences of the events you wish to model. 
- 
+
 Two aa modules, '''aamod_firstlevel_model.m''' and '''aamod_firstlevel_contrasts.m''' are used.  In aa version 3, it was necessary to customise these, but this is usually no longer necessary, as all the description of the model is now separated into the task settings for the modules. 
 
 = First level modelling =
