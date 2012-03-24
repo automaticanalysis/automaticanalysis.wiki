@@ -7,7 +7,6 @@
 <inputstreams>
 <stream>aamod_realign00001.epi</stream>
 </inputstreams>
-</syntaxhighlight>
 ```
 Within the module, you may refer to the stream either by its qualified name (useful if there is more than one - say epis from to different stages) or by its abbreviated name (just epi) if there is only one.
 |-
@@ -23,9 +22,9 @@ Within the module, you may refer to the stream either by its qualified name (use
 * new diagnostic images (e.g. fsl BET, normalisation and extended coregistration)
 |-
 | * 10/12/2011 feature - added facility to queue jobs through [http://research.cs.wisc.edu/condor/ Condor]. Put into your user script:
-<syntaxhighlight lang="matlab">
+```matlab
 aap.options.wheretoprocess='condor';
-</syntaxhighlight>
+```
 |-
 | * 4/12/2011 feature - raw dicom data for each subject can now be arranged in any kind of arbitrary directory structure, such as all files in one folder (like Robart's data), one file per MR acquisition (like CBU data), or in fact any other structure whatsoever. The "aamod_autoidentifyseries" module scans every dicom file provided for its series and acquisition numbers, and organizes the input using these.
 |-
@@ -55,9 +54,9 @@ It has been developed by [[http://cusacklab.org cusacklab.org]] with contributio
 
 == New modules ==
 * Easy specification of fMRI models and contrasts with ''' minimal or no Matlab coding '''. It's as easy as adding lines like this to your user script:
-<syntaxhighlight lang="matlab">
+```matlab
 aap=aas_addevent(aap,'aamod_firstlevel_model','*','*','VisualStimulus',ons,dur);
-</syntaxhighlight>
+```
 * Support for multi-echo EPI data
 * VBM with Dartel (from Jonathan Peelle)
 
