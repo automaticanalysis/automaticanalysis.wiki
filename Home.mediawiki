@@ -1,3 +1,4 @@
+[File http://www.cambridgeneuroimaging.com/aawiki/images/aa4.gif]
 = What is aa, and why use it? =
 Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab. It supports SPM 5/8 and some functions from FSL.
 
