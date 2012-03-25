@@ -2,7 +2,7 @@
 Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab. It supports SPM 5/8 and some functions from FSL.
 
 [[File:brainimg2.jpg]] 
-*'''Automatic'''. Virtually automatic analysis: currently up to the end of smoothing using a [[Available-Recipes|typical fMRI recipe]] with minimal coding, and the end of second level statistics with a [[Scripting | little customisation]].
+*'''Automatic'''. Virtually automatic analysis: currently up to the end of smoothing using a [[Available-Tasklists|typical fMRI recipe]] with minimal coding, and the end of second level statistics with a [[Scripting | little customisation]].
 *'''Flexible control'''. Users new to neuroimaging are directed to what is essential with other settings taking sensible defaults. More experienced users can easily change a range of settings, and advanced users can modify components of the system to change any behaviour.
 *'''Restartable'''. If AA stops for any reason, restarting it will make it begin at the stage where it left off.
 *'''Parallel processing'''. Where multiple machines are available, AA jobs can seamlessly be distributed across them.
