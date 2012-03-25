@@ -31,7 +31,7 @@ Raw dicom data for each subject can now be arranged in any kind of arbitrary dir
 === 19/3/2011 new feature ===
 Ability to [[Branched-Tasklists|select particular sessions to be run on a branch of a tasklist]]
 === 17/3/2011 new feature ===
-New [[Modelling_and_Contrasts|first level model and contrast]] scripts with little or no scripting
+New [[Modelling-and-Contrasts|first level model and contrast]] scripts with little or no scripting
 The "AA" (Automatic Analysis) software package automates the analysis of neuroimaging data using SPM. It is written in Matlab and designed to be compatible with recent versions of SPM (SPM 5 and SPM 8) and NIFTI data.
 
 It has been developed by [[http://cusacklab.org|cusacklab.org]] with contributions from others at the MRC CBU in Cambridge, UK.
