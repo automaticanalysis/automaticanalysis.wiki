@@ -17,24 +17,24 @@ Within the module, you may refer to the stream either by its qualified name (use
 * capability for multiple structurals (e.g. MP2RAGE; T1&T2)
 * automatic detection of volume TR for Siemens 3D sequences
 * new diagnostic images (e.g. fsl BET, normalisation and extended coregistration)
-=== 10/12/2011 new feature ===
+'''10/12/2011 new feature'''
 Added facility to queue jobs through [http://research.cs.wisc.edu/condor/ Condor]. Put into your user script:
 ```matlab
 aap.options.wheretoprocess='condor';
 ```
-=== 4/12/2011 new feature ===
+'''4/12/2011 new feature'''
 Raw dicom data for each subject can now be arranged in any kind of arbitrary directory structure, such as all files in one folder (like Robart's data), one file per MR acquisition (like CBU data), or in fact any other structure whatsoever. The "aamod_autoidentifyseries" module scans every dicom file provided for its series and acquisition numbers, and organizes the input using these.
-=== 20/3/2011 new documentation ===
+'''20/3/2011 new documentation'''
 [[Scripting|Style Guide, How to convert version 3 modules to version 4]]
-=== 20/3/2011 new documentation ===
+'''20/3/2011 new documentation'''
 [[Stream-Reference|new page on streams]] 
-=== 19/3/2011 new feature ===
+'''19/3/2011 new feature'''
 Ability to [[Branched-Tasklists|select particular sessions to be run on a branch of a tasklist]]
-=== 17/3/2011 new feature ===
+'''17/3/2011 new feature'''
 New [[Modelling-and-Contrasts|first level model and contrast]] scripts with little or no scripting
 The "AA" (Automatic Analysis) software package automates the analysis of neuroimaging data using SPM. It is written in Matlab and designed to be compatible with recent versions of SPM (SPM 5 and SPM 8) and NIFTI data.
 
-It has been developed by [http://www.cusacklab.org cusacklab.org] with contributions from others at the MRC CBU in Cambridge, UK.
+It has been developed by [http://www.cusacklab.org cusacklab.org] with contributions from others at the MRC CBU in Cambridge, UK, the Brain and Mind Institute at Western University, and the Donders Centre for Cognitive Neuroimaging
 
 = What's new in aa version 4? =
 == More flexible pipelines ==
