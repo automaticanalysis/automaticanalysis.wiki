@@ -59,7 +59,7 @@ rather than
 Both syntaxes work, but it is easier to change the name of a module in the former syntax because only the .xml filename must be changed, and not the .xml code itself.
 
 == Matlab code for aa ==
-For aa version 3, you can look at this [http://www.cambridgeneuroimaging.com/autoDoc summary of the Matlab functions underlying aa]
+Browse the code on github.com
 
 == XML code underlying recipes (aa version 4) ==
 The code for an example recipe, from ''aap_tasklist_typical_fmri.xml'' is shown below. Items can be added to the end of any recipe in your user script with the aas_addtask command, or you may copy and modify the .xml tasklist to fit your particular analysis.
