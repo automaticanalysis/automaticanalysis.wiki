@@ -37,18 +37,18 @@ The "AA" (Automatic Analysis) software package automates the analysis of neuroim
 It has been developed by [http://www.cusacklab.org cusacklab.org] with contributions from others at the MRC CBU in Cambridge, UK, the Brain and Mind Institute at Western University, and the Donders Centre for Cognitive Neuroimaging
 
 = What's new in aa version 4? =
-== More flexible pipelines ==
+'''More flexible pipelines'''
 * Simpler to specify and so fewer opportunities to make mistakes
 * Easy reordering of modules
 * [[Branched-Tasklists|Arbitrarily branched pipelines]]
 
-== Better organisation and more efficient calculation ==
+'''Better organisation and more efficient calculation'''
 * Structured record of inputs and outputs from each module
 * Results are structured, making them quicker to navigate or tidy up
 * If you change some earlier stage, only the later stages that can be affected are redone
 * There are more opportunities for parallel execution of modules
 
-== New modules ==
+'''New modules'''
 * Easy specification of fMRI models and contrasts with ''' minimal or no Matlab coding '''. It's as easy as adding lines like this to your user script:
 ```matlab
 aap=aas_addevent(aap,'aamod_firstlevel_model','*','*','VisualStimulus',ons,dur);
@@ -56,7 +56,7 @@ aap=aas_addevent(aap,'aamod_firstlevel_model','*','*','VisualStimulus',ons,dur);
 * Support for multi-echo EPI data
 * VBM with Dartel (from Jonathan Peelle)
 
-== More flexible computing configurations ==
+'''More flexible computing configurations'''
 * The system knows what specific data any given module needs, and can just provide it with this. This allows better use of local scratch storage, rather than relying on remote (NFS or Amazon S3) file storage.
 * In-built integration with cloud computing
 
