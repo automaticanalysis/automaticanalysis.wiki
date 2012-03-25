@@ -27,14 +27,14 @@ Raw dicom data for each subject can now be arranged in any kind of arbitrary dir
 === 20/3/2011 new documentation ===
 [[Scripting|Style Guide, How to convert version 3 modules to version 4]]
 === 20/3/2011 new documentation ===
-[[Stream_Reference|new page on streams]] 
+[[Stream-Reference|new page on streams]] 
 === 19/3/2011 new feature ===
-Ability to [[Branched_Tasklists|select particular sessions to be run on a branch of a tasklist]]
+Ability to [[Branched-Tasklists|select particular sessions to be run on a branch of a tasklist]]
 === 17/3/2011 new feature ===
 New [[Modelling_and_Contrasts|first level model and contrast]] scripts with little or no scripting
 The "AA" (Automatic Analysis) software package automates the analysis of neuroimaging data using SPM. It is written in Matlab and designed to be compatible with recent versions of SPM (SPM 5 and SPM 8) and NIFTI data.
 
-It has been developed by [[http://cusacklab.org cusacklab.org]] with contributions from others at the MRC CBU in Cambridge, UK.
+It has been developed by [[http://cusacklab.org|cusacklab.org]] with contributions from others at the MRC CBU in Cambridge, UK.
 
 = What's new in aa version 4? =
 == More flexible pipelines ==
@@ -70,7 +70,7 @@ Take a look at other [[New-Features-In-Version-4]]
 *'''Parallel processing'''. Where multiple machines are available, AA jobs can seamlessly be distributed across them.
 *'''Well behaved'''. Field maps and structurals are automatically detected. Structurals can be automatically copied to a chosen location.
 *'''Minimal overhead'''. To run an analysis, you only need one short script, and access to the aa library, which is typically installed in a central location at each site as a read-only directory structure. Individual settings can then be changed, new files added or files overridden. This means that the number of scripts for each new fMRI study is kept minimal, making it easier to track down what happened at a later date.
-*'''Easy to maintain''' The code components are stored in a central [http://en.wikipedia.org/wiki/Subversion_(software) SVN] repository, such that changes and new components can be easily be released and updated.
+*'''Easy to maintain''' The code components are stored in a central [http://en.wikipedia.org/wiki/Subversion_(software)|SVN] repository, such that changes and new components can be easily be released and updated.
 *'''Record keeping'''. Unlike SPM used from the GUI, the system records all parameters used, and allows easy recreation of a dataset from the raw data at a later date.
 *'''Modular, with simple interface'''. Matlab programmers can easily write new [[Manual |modules]] and incorporate them into the processing stream.
 *'''Support for EEG & MEG as well as FMRI'''. Exploit the power of SPM's unique source localisation and multiple comparisons correction.
