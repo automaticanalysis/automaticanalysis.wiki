@@ -1,3 +1,21 @@
+= What is aa, and why use it? =
+Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab. It supports SPM 5/8 and some functions from FSL.
+
+[[File:brainimg2.jpg]] 
+*'''Automatic'''. Virtually automatic analysis: currently up to the end of smoothing using a [[Available-Recipes|typical fMRI recipe]] with minimal coding, and the end of second level statistics with a [[Scripting | little customisation]].
+*'''Flexible control'''. Users new to neuroimaging are directed to what is essential with other settings taking sensible defaults. More experienced users can easily change a range of settings, and advanced users can modify components of the system to change any behaviour.
+*'''Restartable'''. If AA stops for any reason, restarting it will make it begin at the stage where it left off.
+*'''Parallel processing'''. Where multiple machines are available, AA jobs can seamlessly be distributed across them.
+*'''Well behaved'''. Field maps and structurals are automatically detected. Structurals can be automatically copied to a chosen location.
+*'''Minimal overhead'''. To run an analysis, you only need one short script, and access to the aa library, which is typically installed in a central location at each site as a read-only directory structure. Individual settings can then be changed, new files added or files overridden. This means that the number of scripts for each new fMRI study is kept minimal, making it easier to track down what happened at a later date.
+*'''Easy to maintain''' The code components are stored in a central [http://en.wikipedia.org/wiki/Subversion_(software)|SVN] repository, such that changes and new components can be easily be released and updated.
+*'''Record keeping'''. Unlike SPM used from the GUI, the system records all parameters used, and allows easy recreation of a dataset from the raw data at a later date.
+*'''Modular, with simple interface'''. Matlab programmers can easily write new [[Manual |modules]] and incorporate them into the processing stream.
+*'''Support for EEG & MEG as well as FMRI'''. Exploit the power of SPM's unique source localisation and multiple comparisons correction.
+
+= Extend =
+Try multi-voxel pattern analysis with [http://mvpaa.sourceforge.net/ MVPaa] from Alejandro Vicente-Grabovetsky.
+
 = Recent updates =
 '''13/3/2012 new feature'''
 * You may now set up more complex pipelines by qualifying inputs to a module in the xml (or programatically) like this: 
@@ -61,23 +79,6 @@ aap=aas_addevent(aap,'aamod_firstlevel_model','*','*','VisualStimulus',ons,dur);
 * In-built integration with cloud computing
 
 Take a look at other [[New-Features-In-Version-4]]
-
-= Why aa? =
-[[File:brainimg2.jpg]] 
-*'''Automatic'''. Virtually automatic analysis: currently up to the end of smoothing using a [[Available-Recipes|typical fMRI recipe]] with minimal coding, and the end of second level statistics with a [[Scripting | little customisation]].
-*'''Flexible control'''. Users new to neuroimaging are directed to what is essential with other settings taking sensible defaults. More experienced users can easily change a range of settings, and advanced users can modify components of the system to change any behaviour.
-*'''Restartable'''. If AA stops for any reason, restarting it will make it begin at the stage where it left off.
-*'''Parallel processing'''. Where multiple machines are available, AA jobs can seamlessly be distributed across them.
-*'''Well behaved'''. Field maps and structurals are automatically detected. Structurals can be automatically copied to a chosen location.
-*'''Minimal overhead'''. To run an analysis, you only need one short script, and access to the aa library, which is typically installed in a central location at each site as a read-only directory structure. Individual settings can then be changed, new files added or files overridden. This means that the number of scripts for each new fMRI study is kept minimal, making it easier to track down what happened at a later date.
-*'''Easy to maintain''' The code components are stored in a central [http://en.wikipedia.org/wiki/Subversion_(software)|SVN] repository, such that changes and new components can be easily be released and updated.
-*'''Record keeping'''. Unlike SPM used from the GUI, the system records all parameters used, and allows easy recreation of a dataset from the raw data at a later date.
-*'''Modular, with simple interface'''. Matlab programmers can easily write new [[Manual |modules]] and incorporate them into the processing stream.
-*'''Support for EEG & MEG as well as FMRI'''. Exploit the power of SPM's unique source localisation and multiple comparisons correction.
-
-= Extend =
-
-Try multi-voxel pattern analysis with [http://mvpaa.sourceforge.net/ MVPaa] from Alejandro Vicente-Grabovetsky.
 
 ----
 
