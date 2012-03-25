@@ -1,0 +1,27 @@
+= Motivation for the developments =
+Version 4 will have a number of major new features
+
+== Facility to derive analyses from other analyses ==
+This can be used to set up diverging pipelines. So, for example, one might want to set up analyses to try out a number of different parameter options. e.g., try with and without slice timing; try smoothing at 8, 12, 16 mm. These multiple analyses can be set up to run from a single user script. The data are branched at the appropriate point - so for example, when testing different smoothing kernels, the previous stages that they have in common are executed just once.
+
+== Facility to use cloud computing ==
+Commodity cloud computing services provide a cheap and enormously scalable way to execute large computing jobs. You save on the costs of buying new hardware, building associated infrastructure (e.g., server rooms, a/c) and maintenance costs (e.g., sysadmin staff). A startup, Cambridge Neuroimaging, handles this for you.
+
+== Facility to use a filesystem not directly connected to computation machines ==
+It is sometimes advantageous to run analyses on the hard-drive of the local machine, rather than access the remote filesystem where all of your data are stored. aa version 4 can retrieve the files necessary for a given processing stage, and then send them back to the remote filesystem afterwards.
+
+== Automatic pipelining of data ==
+With new aa modules (those included in version 4), data are automatically fed from one module to the next, so that their order can be easily changed, or modules removed.
+
+= The concept of data streams =
+An innovation in the basic technology is the idea of data streams. A stream is a particular kind of data, such as &quot;epi&quot; or &quot;structural&quot; that gets passed from one stage to the next. Most modules take one or more data stream as an input and export one or more streams. 
+
+Streams are used to calculate dependencies between modules, so that the parallel scheduler can work out what stages must be run before other stages. They are used to allow the importing and exporting of data from a remote machine or cloud computing storage. And, they are used to connect up derived analyses. They also make it easier to reorder processing pipelines without worrying about the particular prefixes data are given by SPM.
+
+= Cloud computing =
+[http://www.cambridgeneuroimaging.com Cambridge Neuorimaging] provide aa compatible cloud computing resources. You may set up an aa analysis on your local machine, but then specify other locations for the storage and/or processing of the data. The cloud has hundreds of machines ready to expedite your jobs.</field>
+		<field name="old_flags">utf-8</field>
+	</row>
+	<row>
+		<field name="old_id">459</field>
+		<field name="old_text">The &quot;AA&quot; (Automatic Analysis) software package automates the analysis of neuroimaging data using SPM. It is written in Matlab and designed to be compatible with recent versions of SPM (SPM 5 and SPM 8) and NIFTI data.
