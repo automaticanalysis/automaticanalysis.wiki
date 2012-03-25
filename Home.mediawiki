@@ -40,7 +40,7 @@ It has been developed by [[http://cusacklab.org cusacklab.org]] with contributio
 == More flexible pipelines ==
 * Simpler to specify and so fewer opportunities to make mistakes
 * Easy reordering of modules
-* [[Branched_Tasklists|Arbitrarily branched pipelines]]
+* [[Branched-Tasklists|Arbitrarily branched pipelines]]
 
 == Better organisation and more efficient calculation ==
 * Structured record of inputs and outputs from each module
@@ -60,11 +60,11 @@ aap=aas_addevent(aap,'aamod_firstlevel_model','*','*','VisualStimulus',ons,dur);
 * The system knows what specific data any given module needs, and can just provide it with this. This allows better use of local scratch storage, rather than relying on remote (NFS or Amazon S3) file storage.
 * In-built integration with cloud computing
 
-Take a look at other [[New_Features_In_Version_4]]
+Take a look at other [[New-Features-In-Version-4]]
 
 = Why aa? =
 [[File:brainimg2.jpg]] 
-*'''Automatic'''. Virtually automatic analysis: currently up to the end of smoothing using a [[Available_Recipes|typical fMRI recipe]] with minimal coding, and the end of second level statistics with a [[Scripting | little customisation]].
+*'''Automatic'''. Virtually automatic analysis: currently up to the end of smoothing using a [[Available-Recipes|typical fMRI recipe]] with minimal coding, and the end of second level statistics with a [[Scripting | little customisation]].
 *'''Flexible control'''. Users new to neuroimaging are directed to what is essential with other settings taking sensible defaults. More experienced users can easily change a range of settings, and advanced users can modify components of the system to change any behaviour.
 *'''Restartable'''. If AA stops for any reason, restarting it will make it begin at the stage where it left off.
 *'''Parallel processing'''. Where multiple machines are available, AA jobs can seamlessly be distributed across them.
