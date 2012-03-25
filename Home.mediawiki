@@ -1,5 +1,5 @@
 = Recent updates =
-=== 13/3/2012 new feature ===
+'''13/3/2012 new feature'''
 * You may now set up more complex pipelines by qualifying inputs to a module in the xml (or programatically) like this: 
 ```xml
 <inputstreams>
@@ -8,9 +8,9 @@
 ```
 Within the module, you may refer to the stream either by its qualified name (useful if there is more than one - say epis from to different stages) or by its abbreviated name (just epi) if there is only one.
 
-=== Jan 2012 bugfix ===
+'''Jan 2012 bugfix'''
 * There was a bug in aamod_firstlevel_model that will have disrupted your events if you used durations that different from onset to onset, and you didn't pre-sort your onsets (i.e., they weren't in ascending temporal order)
-=== 20/1/2012 features ===
+'''20/1/2012 features'''
 * added fieldmap capability with unwarping
 * extended (more robust) coregistration of EPIs & structural to MNI templates
 * robust brain extraction with fsl BET
