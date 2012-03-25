@@ -1,4 +1,3 @@
-
 Version 4 allows for more complex tasklist designs. In particular, it allows for branched tasklists, where the analysis pipeline splits at some point into two or more parts. As an example, you could evaluate whether doing motion correction or slice timing first is best. Or, you could compare two first level models. Or you could branch twice, and do these two things together.
 
 == Selecting a subset of sessions for some branches ==
@@ -14,8 +13,6 @@ If you wish some part of your tasklist to be only run on a subset of the session
 ‘‘‘
 
 where the ''<selected_sessions>'' tag may be either names of one or more sessions separated by [space] or a list of sessions numbers.
-
-''This feature was installed at the CBU in aa_ver4_devel on 29/3/2011''
 
 == aap_tasklist_branching_example1.xml ==
 Here is the first of two branching examples, available in the aa_recipes_and_parametersets directory. It is on the [http://imaging.mrc-cbu.cam.ac.uk/svn/aa/versions/release-4.0-beta/aa_recipes_and_parametersets/aap_tasklist_branching_example1.xml SVN here.] In the following example, note the ''<module>'' tags around the two ''<branch>'' structures
