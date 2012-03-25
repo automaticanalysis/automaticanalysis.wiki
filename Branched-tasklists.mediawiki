@@ -10,7 +10,7 @@ If you wish some part of your tasklist to be only run on a subset of the session
     ... modules for to be only executed on these two sessions ...
   </branch>
 </module>
-‘‘‘
+```
 
 where the ''<selected_sessions>'' tag may be either names of one or more sessions separated by [space] or a list of sessions numbers.
 
@@ -62,7 +62,7 @@ The ''<analysisid_suffix>'' tags specify a suffix to be added to the analysis di
     </tasklist>
 </aap>
 
-‘‘‘
+```
 
 == aap_tasklist_branching_example3.xml ==
 On [http://imaging.mrc-cbu.cam.ac.uk/svn/aa/versions/release-4.0-beta/aa_recipes_and_parametersets/aap_tasklist_branching_example3.xml SVN here.]
@@ -127,4 +127,4 @@ You may add as many nested branches as you wish. This example includes double br
         </main>
     </tasklist>
 </aap>
-‘‘‘
+```
