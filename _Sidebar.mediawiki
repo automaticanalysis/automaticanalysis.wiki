@@ -1,4 +1,4 @@
-[[http://www.cambridgeneuroimaging.com/aawiki/images/aa4.gif]]
+[[images/aa_tight.png]]
 * [[Home|Home]]
 * [[Manual|Getting started]]
 * [[Available-Tasklists|Available tasklists]]
