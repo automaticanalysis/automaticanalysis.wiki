@@ -15,8 +15,6 @@
 
 '' Thanks to Jonathan Peelle for these ''
 
-aa ver 3 recipes are listed [[Aaver3_Recipes | here]]
-
 = Typical fMRI analysis tasklist =
 The tasklist is specified in the recipe. In aa version 4, you can only specify one parameter in the aarecipe command, which is taken as the tasklist.
 
