@@ -1,10 +1,10 @@
 * [[Home|Home]]
 * [[Manual|Getting started]]
-* [[Available_Tasklists|Available tasklists]]
+* [[Available_tasklists|Available tasklists]]
 * [[Scripting|Scripting]]
 * [[Modelling-and-Contrasts|Modelling and Contrasts]]
 * [[Branched-Tasklists|Branched tasklists]]
 * [[Parallel|Parallel]]
 * [[Manual-Reference|Reference - commands]]
 * [[Stream-Reference|Reference - streams]]
-* [[Installation|Installation]]
+
