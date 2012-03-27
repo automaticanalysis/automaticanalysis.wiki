@@ -1,6 +1,6 @@
 * [[Home|Home]]
 * [[Manual|Getting started]]
-* [[Available_tasklists|Available tasklists]]
+* [[Available-Tasklists|Available tasklists]]
 * [[Scripting|Scripting]]
 * [[Modelling-and-Contrasts|Modelling and Contrasts]]
 * [[Branched-Tasklists|Branched tasklists]]
