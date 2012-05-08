@@ -69,6 +69,7 @@ aap=aas_addevent(aap,'aamod_firstlevel_model','*','*','VisualStimulus',ons,dur);
 ```
 * Support for multi-echo EPI data
 * VBM with Dartel (from Jonathan Peelle)
+* MVPaa (Multi Voxel Pattern [automatic] analysis; from Alejandro Vicente Grabovetsky)
 
 '''More flexible computing configurations'''
 * The system knows what specific data any given module needs, and can just provide it with this. This allows better use of local scratch storage, rather than relying on remote (NFS or Amazon S3) file storage.
