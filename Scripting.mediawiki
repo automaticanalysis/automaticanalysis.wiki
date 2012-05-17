@@ -67,9 +67,39 @@ Each module comprises two files: a Matlab (.m) file containing the code, and an 
 The XML wrapper file contains:
 (1) basic descriptors for a module, such as the domain over which it should be executed (once-per-study, once-per-subject or once-per session)
 (2) the input and output streams for the module
-(3) any settings the module can take
+(3) any settings the module can take [optional]
 
-An example is:
+An example with all of these parts is the file aamod_norm_write_meanepi.xml:
+
+```xml
+<aap>
+    <tasklist>
+        <currenttask domain='subject' mfile_alias='aamod_norm_write' desc='SPM normalisation write (stream mean EPI)' modality='MRI'>
+            
+            <qsub>
+                <timeBase>0.1</timeBase>
+                <memoryBase>0.2</memoryBase>
+            </qsub>
+            
+            <permanenceofoutput>2</permanenceofoutput>
+            
+            <session>1</session>
+            
+            <inputstreams>
+                <stream>normalisation_seg_sn</stream>  
+                <stream>meanepi</stream>
+            </inputstreams>
+            
+            <outputstreams>
+                <stream>meanepi</stream>
+            </outputstreams>
+            
+        </currenttask>
+    </tasklist>
+</aap>
+```
+
+Note the optional mfile_alias='xxx' attribute, which specifies the mfile that should be used to execute the code. 
 
 == XML code underlying recipes (aa version 4) ==
 The code for an example recipe, from ''aap_tasklist_typical_fmri.xml'' is shown below. Items can be added to the end of any recipe in your user script with the aas_addtask command, or you may copy and modify the .xml tasklist to fit your particular analysis.
