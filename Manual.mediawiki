@@ -12,6 +12,8 @@ There are then many modules that perform processing of the MRI data, taking one 
 
  aamod_realign / aamod_slicetiming / aamod_smooth
 
+To see a brief description of more modules, go to "Reference - Modules" from the sidebar on the top right of this page. Or, see the comments in the .m files of the aamod_* files in the aa_modules directory of the code.
+
 == The engine ==
 
 The engine (usually via the aa_doprocessing command) takes a description of the tasks you wish to perform, and then runs the appropriate modules. It also provides a number of helper subroutines to support the modules (beginning aas_), and also some useful utilities such as the aa_benchmark command to measure analysis times, and the aa_report tool to generate an HTML summary.
