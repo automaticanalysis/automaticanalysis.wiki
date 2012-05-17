@@ -350,7 +350,7 @@ EPI filenames are short versions of subject number – either session code (e.g.
 Evaluates any wildcards in the subject names.
 
 === aamod_autoidentifyseries.m ===
-
+THIS IS NO LONGER AN INITIALISATION MODULE, BUT A FULL MODULE TO BE ADDED TO YOUR TASKLIST.
 Identifies data series in the raw data that correspond to fieldmaps, MPRAGE structurals and realtime T maps. For speed, stored in .mat file in subject directory the first time, and loaded from this thereafter.
 
 == Modules & helper functions ==
