@@ -5,7 +5,7 @@ Scans the input DICOM files for a single subject, categorizing them by acquisiti
 
 If you are starting with Nifti and not DICOM files (a little less preferable) then you won't need this module. Despite its title, this module has evolved and probably now works across scanners (although I'm not aware of it being tested). For aa veterans - it is now part of the main tasklist, and it saves its output to a stream, rather than a run-every-time initialization module that writes its output to the aap structure.
 
-==== Parameters ====
+''Parameters''
 The following fields contain parts of the protocol name used to uniquely identify the series:
 ```xml
 <aap>
