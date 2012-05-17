@@ -61,6 +61,16 @@ Both syntaxes work, but it is easier to change the name of a module in the forme
 == Matlab code for aa ==
 Browse the code on github.com
 
+== XML wrappers for modules ==
+Each module comprises two files: a Matlab (.m) file containing the code, and an XML wrapper (.xml). By default, these two files have the same name apart from their suffix (e.g., aamod_realign.m and aamod_realign.xml). 
+
+The XML wrapper file contains:
+(1) basic descriptors for a module, such as the domain over which it should be executed (once-per-study, once-per-subject or once-per session)
+(2) the input and output streams for the module
+(3) any settings the module can take
+
+An example is:
+
 == XML code underlying recipes (aa version 4) ==
 The code for an example recipe, from ''aap_tasklist_typical_fmri.xml'' is shown below. Items can be added to the end of any recipe in your user script with the aas_addtask command, or you may copy and modify the .xml tasklist to fit your particular analysis.
 
