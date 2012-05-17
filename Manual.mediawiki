@@ -1,8 +1,6 @@
 = The components =
 == Recipe: tasklist and parameters ==
-A recipe describes what needs to be done. It comprises a [[Available_Tasklists | tasklist]], which specifies the set of processing stages (or modules) that need to be executed, and a set of parameters. 
-
-[[File:aarecipe_iconic.png|link=Available_Tasklists]]
+A recipe describes what needs to be done. It comprises a [[Available-Tasklists | tasklist]], which specifies the set of processing stages (or modules) that need to be executed, and a set of parameters. 
 
 == The modules ==
 
