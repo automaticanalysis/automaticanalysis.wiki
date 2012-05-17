@@ -7,5 +7,7 @@
 * [[Branched-Tasklists|Branched tasklists]]
 * [[Parallel|Parallel]]
 * [[Manual-Reference|Reference - commands]]
+* [[Module-Reference|Reference - modules]]
 * [[Stream-Reference|Reference - streams]]
+
 
