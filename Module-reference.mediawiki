@@ -1,7 +1,9 @@
 = Modules by category =
-== Typical general use modules ==
+== Common modules ==
 ''aamod_autoidentifyseries_timtrio''
 Scans the input DICOM files for a single subject, categorizing them by acquisition number (from the DICOM header), and identifying structural and/or fieldmaps.
+
+If you are starting with Nifti and not Dicom files (a little less preferable) then you won't need this module. Despite its title, this module has evolved probably now works across scanners (although I'm not aware of it being tested). This module is now part of the main tasklist, and it saves its output to a stream, rather than a run-every-time initialization module that writes its output to the aap structure.
 
 The following fields are used to identify the structural & fieldmap series:
 ```xml
@@ -28,6 +30,9 @@ The following fields switch on/off the automatic identification of particular se
 ```
 
 == Typical structural (T1/T2) processing modules ==
-aamod_get_dicom_structural
+''aamod_get_dicom_structural''
+Gets a list of all of the DICOM fields that correspond to the structural series (typically, as identified by aamod_autoidentifyseries_timtrio
+
+
 == Typical fMRI EPI processing modules ==
 aamod_
