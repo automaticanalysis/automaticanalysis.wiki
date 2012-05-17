@@ -65,9 +65,9 @@ Browse the code on github.com
 Each module comprises two files: a Matlab (.m) file containing the code, and an XML wrapper (.xml). By default, these two files have the same name apart from their suffix (e.g., aamod_realign.m and aamod_realign.xml). 
 
 The XML wrapper file contains:
- # basic descriptors for a module, such as the domain over which it should be executed (once-per-study, once-per-subject or once-per session)
- # the input and output streams for the module
- # any settings the module can take [optional]
+# basic descriptors for a module, such as the domain over which it should be executed (once-per-study, once-per-subject or once-per session)
+# the input and output streams for the module
+# any settings the module can take [optional]
 
 An example with all of these parts is the file aamod_norm_write_meanepi.xml:
 
