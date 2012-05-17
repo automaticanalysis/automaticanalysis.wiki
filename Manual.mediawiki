@@ -20,7 +20,7 @@ The engine (usually via the aa_doprocessing command) takes a description of the 
 
 The components of the aa system are arranged in a hierarchy. At the top ''recipes'' describe whole processing pipelines and comprise a ''tasklist'' and some ''parameters''. You specify these in a "user script", which describes a single analysis.
 
-The entire specification is contained in a single Matlab structure, usually called 'aap'. This has many elements, to store each of the parameters, and one that specifies the SPM default settings. The most important of these by far from the user’s point of view is the “[[#User Script|User Script]]” described in the next section. An overview of the different types of components is shown in this table:
+The entire specification is contained in a single Matlab structure, usually called 'aap'. This has many elements, to store each of the parameters, and one that specifies the SPM default settings. The most important of these by far from the user’s point of view is the "User Script" described in the next section. An overview of the different types of components is shown in this table:
 
 {| border=1 width=800 cellpadding=4
 ! Component !! Example file !! Description !! File location !! Expertise (to write/modify)
