@@ -1,6 +1,6 @@
 = Modules by category =
 == Typical general use modules ==
-**aamod_autoidentifyseries_timtrio**
+*aamod_autoidentifyseries_timtrio*
 Scans the input DICOM files for a single subject, categorizing them by acquisition number (from the DICOM header), and identifying structural and/or fieldmaps.
 
 The following fields are used to identify the structural & fieldmap series:
