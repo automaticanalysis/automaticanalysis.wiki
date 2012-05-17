@@ -46,7 +46,7 @@ This uses SPM to "normalise" (i.e., find the transformation that warps an indivi
 Uses SPM "realignment" to perform motion correction on the EPI series, realigning each image to the first one. The mean EPI across all images from all sessions gets written to the first session. The realignment parameters, a text file describing the motion in 3 translations and 3 rotations, is written to each session.
 
 === aamod_slicetiming ===
-Performs slice-timing correction. 
+Performs slice-timing correction.
 
 '''Parameters'''
 
