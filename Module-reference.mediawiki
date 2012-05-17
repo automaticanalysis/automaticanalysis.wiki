@@ -46,7 +46,11 @@ This uses SPM to "normalise" (i.e., find the transformation that warps an indivi
 Uses SPM "realignment" to perform motion correction on the EPI series, realigning each image to the first one. The mean EPI across all images from all sessions gets written to the first session. The realignment parameters, a text file describing the motion in 3 translations and 3 rotations, is written to each session.
 
 === aamod_slicetiming ===
-Performs slice-timing correction. You need to set the slice order in your user script (reflecting whether it is descending, ascending and sequential/interleaved). If you use interleaved sequences on a Siemens, beware of the odd behaviour of the scanner - if your volume has an even number of slices, it starts on the even slices (2, 4, 6...), whereas if it has an odd number it starts on the odd slices (1, 3, 5...).
+Performs slice-timing correction. 
+
+'''Parameters'''
+
+You need to set the slice order in your user script (reflecting whether it is descending, ascending and sequential/interleaved). If you use interleaved sequences on a Siemens, beware of the odd behaviour of the scanner - if your volume has an even number of slices, it starts on the even slices (2, 4, 6...), whereas if it has an odd number it starts on the odd slices (1, 3, 5...).
 
 === aamod_coreg_noss ===
 This coregisters a structural to a mean EPI. You'll need to run this ''before aamod_norm_noss'' if you're doing fMRI, and plan to later apply the warping derived from your structural to your EPIs.
