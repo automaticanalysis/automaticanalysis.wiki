@@ -6,6 +6,7 @@
 
 * aap_tasklist_noslicetiming_cbu32channel.xml  - no slice timing, and offset applied to structural prior to normalisation
 
+[[images/Aarecipe.gif]]
 == Structural analsysis ==
 * aap_tasklist_structuralsonly.xml – converts structural and normalizes it
 
