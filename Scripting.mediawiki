@@ -1,8 +1,17 @@
-= Scripting = 
+= Scripting =
+This section addresses how you can extend aa functionality by writing your own modules.
+== Why bother scripting? ==
+If you do repetitive analyses using a point-and-click interface, it is very easy to slip up and make a small mistake. If you're unlucky, there won't be a record of the error you made, or there you won't notice the record. I find for anything but a one-subject pilot experiment, it is much safer to right a script.
+== Why script in aa? ==
+If you have some Matlab code to do some processing, then there is a minimal cost in turning this into an aa module. Once you've done this two or three times, you will probably find it quicker to write code within aa than to not use it, as it provides a number of useful functions for finding data. For example, to get the EPI images from a previous processing stage for subject 1 and session 3 you can use:
+```matlab
+myfiles=aas_getfiles_bystream(aap,'epi',1,3)
+```
+This is typically quicker than writing your own file filters and so on. What's more, the next time you come to use the module on some different data, it will work as soon as you add it to the pipeline.
 == Style guide for writing modules ==
 === Compulsory ===
 You must follow these rules
-* In version 4, you should always get inputs using either ''aas_getinputs_bystream'' or ''aas_getimages_bystream'' (for epis). You may, in exceptional circumstances, use file filtering on particular directories, but this should be very general, so that no matter what processing stages have been run previously (e.g., smoothing, or normalization) the script will pick up the right files.
+* In version 4, you should always get inputs using either ''aas_getinputs_bystream'' (for any image type) or ''aas_getimages_bystream'' (only for epis). You may, in exceptional circumstances, use file filtering on particular directories, but this should be very general, so that no matter what processing stages have been run previously (e.g., smoothing, or normalization) the script will pick up the right files.
 * Within modules, you should always access settings with
 ```matlab
  aap.tasklist.currenttask.settings.[settingname]
