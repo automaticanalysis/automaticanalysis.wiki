@@ -12,7 +12,7 @@ Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab
 *'''Modular, with simple interface'''. Matlab programmers can easily write new [[Manual |modules]] and incorporate them into the processing stream.
 *'''Support for EEG & MEG as well as FMRI'''. Exploit the power of SPM's unique source localisation and multiple comparisons correction.
 
-Presentation to introduce aa: [http://cusacklab.org/downloads/aaworkshop_dec2012_aa.pdf|PDF] [http://cusacklab.org/downloads/aaworkshop_dec2012_aa.key|KEYNOTE]
+Presentation to introduce aa: [[http://cusacklab.org/downloads/aaworkshop_dec2012_aa.pdf|PDF]][[http://cusacklab.org/downloads/aaworkshop_dec2012_aa.key|KEYNOTE]]
 = Recent updates =
 '''13/3/2012 new feature'''
 * You may now set up more complex pipelines by qualifying inputs to a module in the xml (or programatically) like this: 
