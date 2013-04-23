@@ -1,8 +1,9 @@
 = Parallel processing with aa =
 AA has the facility to run multiple parts of your analysis at the same time in parallel. It uses coarse grain parallelism: different instances of modules execute simultaneously, but there is no attempt to subdivide single modules. A multiple subject analysis speeds up by a factor equal to the number of subjects or higher. The precise speed increase depends on the number of jobs you are allocated, which is determined by the memory, processor and Matlab license load on the Linux system.
 
-== Support for new parallel domains ==
-In early 2013 the parallel engine was substantially rewritten. Each module executes on part of the data, as specified by its "domain". Previously, domains could only be at one of three levels: study, subject or session, and it was difficult to implement new domains. Following the re-writing, the domain structure is defined by a tree structure stored in the XML file aap_parameters_defaults.xml, and the properties of this domain through extensions to two files (aas_getN_bydomain, aas_getdirectory_bydomain). Extensions implemented so far support hyperalignment searchlights, and split-session cross validation folds.
+Each module executes on part of the data, as specified by its "domain". So, for example, a module with the domain "subject" is run independently and in parallel on each subject. A module with the domain "session" is run separately on each session.
+
+In early 2013 the parallel engine was substantially rewritten. Previously, domains were restricted to "study", "subject" and "session".  Following the re-writing, new domains can be added fairly easily with a little coding. The domain structure is defined by a tree structure stored in the XML file aap_parameters_defaults.xml, and the properties of this domain through extensions to two files (aas_getN_bydomain, aas_getdirectory_bydomain). Extensions implemented so far support hyperalignment searchlights, and split-session cross validation folds.
 
 == How to use it ==
 === Starting ===
@@ -65,5 +66,4 @@ You will get the best performance if your worker jobs are distributed across mac
 You may wrap up [[Scripting#Writing your own modules|your own code]] as an AA module, which has a low overhead (approximately 10 additional lines). AA will then happily schedule them to run in parallel.
 
 When writing modules, if possible, it is good practice to make them execute at the session rather than subject level, as this allows greater parallism. For this reason, ''aamod_smoooth'' and ''aamod_normwrite'' have been modified to run once per session rather than once per subject.
-
 
