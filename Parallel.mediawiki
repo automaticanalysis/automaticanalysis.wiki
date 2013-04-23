@@ -1,5 +1,4 @@
 = Parallel processing with aa =
- 
 AA has the facility to run multiple parts of your analysis at the same time in parallel. It uses coarse grain parallelism: different instances of modules execute simultaneously, but there is no attempt to subdivide single modules. A multiple subject analysis speeds up by a factor equal to the number of subjects or higher. The precise speed increase depends on the number of jobs you are allocated, which is determined by the memory, processor and Matlab license load on the Linux system.
 
 = Support for new parallel domains =
