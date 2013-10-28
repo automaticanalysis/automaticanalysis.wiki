@@ -4,7 +4,7 @@ The first release of this (Oct 2013) is currently in the devel-share branch of a
 User script: aa_user_diffusion.m
 Tasklist: aap_tasklist_diffusion.xml
 
-### Typical diffusion modules
+### Typical tasklist for diffusion
 * **aamod_get_dicom_diffusion**: Gets a list of all of the DICOM files that correspond to the diffusion series (typically, as identified by aamod_autoidentifyseries_timtrio)
 * **aamod_convert_diffusion**: Convert diffusion images from DICOM to NIFTI
 * **aamod_3dto4d_diffusion**: Convert diffusion images from 3D to 4D. The XML file is 'aamod_3dto4d_diffusion.xml' which refers to the matlab file (using mfile_alias) 'aamod_3dto4d.m'
