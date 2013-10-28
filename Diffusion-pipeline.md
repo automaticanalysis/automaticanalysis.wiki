@@ -30,8 +30,8 @@ Outputs: seed voxels to voxels in target2 mask space matrix. It saves a matrix w
 ## Branching
 The example tasklist uses a branched pipeline, so that it is easy to duplicate the branch and repeat the analysis for different seed and target ROIs. The modules in this branch are as follows.
 
-The first version of the diffusion pipeline was written by Rhodri Cusack and Leire Zubiaurre-Elorza in Summer/Fall 2013.
-
 ## Spatial normalization with SPM
 As they're using FSL for diffusion analysis, diffusion pipelines often use FSL for normalization. However, we've used SPM, so that the pipeline results can be more easily compared with fMRI results processed using SPM/aa.
+
+_Blame: The first version of the diffusion pipeline was written by Rhodri Cusack and Leire Zubiaurre-Elorza in Summer/Fall 2013._
  
