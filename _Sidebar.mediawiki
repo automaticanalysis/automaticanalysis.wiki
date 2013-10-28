@@ -6,6 +6,7 @@
 * [[Modelling-and-Contrasts|Modelling and Contrasts]]
 * [[Branched-Tasklists|Branched tasklists]]
 * [[Parallel|Parallel]]
+* [[Diffusion|Diffusion]]
 * [[Manual-Reference|Reference - commands]]
 * [[Module-Reference|Reference - modules]]
 * [[Stream-Reference|Reference - streams]]
