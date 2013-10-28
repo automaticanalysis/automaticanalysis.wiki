@@ -1,9 +1,9 @@
 The first release of this (Oct 2013) is currently in the **devel-share** branch of aa.
 
 ### Example 
-User script: _aa_user_diffusion.m _
+_User script:_ aa_user_diffusion.m 
 
-Tasklist: _aap_tasklist_diffusion.xml _
+_Tasklist:_ aap_tasklist_diffusion.xml
 
 ### Typical tasklist for diffusion
 * **aamod_get_dicom_diffusion**: Gets a list of all of the DICOM files that correspond to the diffusion series (typically, as identified by aamod_autoidentifyseries_timtrio)
