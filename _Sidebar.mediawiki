@@ -10,4 +10,4 @@
 * [[Command-Reference|Reference - commands]]
 * [[Module-Reference|Reference - modules]]
 * [[Stream-Reference|Reference - streams]]
-* [[Stream-Reference|Reference - dependencies]]
+* [[Dependency-Reference|Reference - dependencies]]
