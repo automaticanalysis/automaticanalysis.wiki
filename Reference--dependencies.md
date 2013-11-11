@@ -1,7 +1,7 @@
 # The tree of dependencies
 Each module executes at a particular domain (e.g., once per subject, once per session). The domains are defined by a tree, defined using XML in aap.directory_conventions.parallel_dependencies. This specifies which domains are children of which other domains (e.g., a scanning session is the child of a subject).
 
-![Domain dependency tree](https://github.com/rhodricusack/automaticanalysis/gh-pages/images/dependency_tree.png)
+![Domain dependency tree](images/dependency_tree.png)
 
 # Inputs and outputs
 Data access for modules is constrained by two rules:
