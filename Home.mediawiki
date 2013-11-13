@@ -1,5 +1,8 @@
 = What is aa, and why use it? =
-Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab. It supports SPM 5/8 and some functions from FSL.
+Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab. It supports SPM 5/8 and some functions from FSL. 
+
+[http://github.com/rhodricusack/automaticanalysis/blob/gh-pages/documents/Cusack_aa_hbm2012_v2.pdf?raw=true | Poster from HBM 2012] 
+Presentation to introduce aa: [ http://cusacklab.org/downloads/aaworkshop_dec2012_aa.pdf PDF] [http://cusacklab.org/downloads/aaworkshop_dec2012_aa.key Keynote]
 
 *'''Automatic'''. Virtually automatic analysis: full group-level statistics using a [[Available-Tasklists|typical fMRI recipe]] with minimal coding
 *'''Flexible control'''. Users new to neuroimaging are directed to what is essential with other settings taking sensible defaults. More experienced users can easily change a range of settings, and advanced users can modify components of the system to change any behaviour.
@@ -12,8 +15,8 @@ Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab
 *'''Modular, with simple interface'''. Matlab programmers can easily write new [[Manual |modules]] and incorporate them into the processing stream.
 *'''Support for EEG & MEG as well as FMRI'''. Exploit the power of SPM's unique source localisation and multiple comparisons correction.
 
-Presentation to introduce aa: [ http://cusacklab.org/downloads/aaworkshop_dec2012_aa.pdf PDF] [http://cusacklab.org/downloads/aaworkshop_dec2012_aa.key Keynote]
 = Recent updates =
+2012-2013 many new features and updates (e.g., ANTs, MVPA, VBM, diffusion with FSL, freesurfer)- check github commits. 
 '''13/3/2012 new feature'''
 * You may now set up more complex pipelines by qualifying inputs to a module in the xml (or programatically) like this: 
 ```xml
