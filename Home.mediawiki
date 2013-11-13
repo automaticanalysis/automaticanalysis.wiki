@@ -2,6 +2,7 @@
 Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab. It supports SPM 5/8 and some functions from FSL. 
 
 [http://github.com/rhodricusack/automaticanalysis/blob/gh-pages/documents/Cusack_aa_hbm2012_v2.pdf?raw=true Poster from HBM 2012] 
+
 Presentation to introduce aa: [ http://cusacklab.org/downloads/aaworkshop_dec2012_aa.pdf PDF] [http://cusacklab.org/downloads/aaworkshop_dec2012_aa.key Keynote]
 
 *'''Automatic'''. Virtually automatic analysis: full group-level statistics using a [[Available-Tasklists|typical fMRI recipe]] with minimal coding
