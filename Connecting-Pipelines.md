@@ -69,7 +69,7 @@ aap = aas_addsubject(aap, 'pedTest_100713', [0 0]);
 aap = buildSubjectModel(aap, [98 98], [1 2], 0, 0, 0, {'aamod_firstlevel*' 'aamod_GLM*'});
 
 % Create the remoteAAlocations structure.  In this example, there is only one remote location.
-% In the remote locations, there are two branches: normalised (1st branch) and and non-normalised
+% In the remote location, there are two branches: normalised (1st branch) and and non-normalised
 % 2nd % branch).  By default, aas_connectAApipelines would grab the epi stream from the *last* 
 % stage at which epi is an output (i.e., somewhere in the second, non-normalised, branch).  I want
 % the normalised data, so I use 'maxstagetag' to tell aas_connectAApipelines where to look.
