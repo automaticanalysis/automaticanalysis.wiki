@@ -58,7 +58,7 @@ aap.tasksettings.aamod_unnormalise_rois.ROIlist = 'L_Heschel_roi.nii';
 aap.tasksettings.aamod_GLMdenoise_noEPI.GDmode = 'SPMdesign';
 
 % The Sessions: these *must* be the names of sessions in the remote location.
-% Here, I specify only two of the four sessions that are present in the remote locate.  
+% Here, I specify only two of the four sessions that are present in the remote location.  
 aap = aas_addsession(aap,'lullabies_1');
 aap = aas_addsession(aap,'lullabies_2');
 
