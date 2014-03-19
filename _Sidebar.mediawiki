@@ -5,6 +5,7 @@
 * [[Scripting|Scripting]]
 * [[Modelling-and-Contrasts|Modelling and Contrasts]]
 * [[Branched-Tasklists|Branched tasklists]]
+* [[Connecting Pipelines|Connecting Pipelines]]
 * [[Parallel|Parallel]]
 * [[Diffusion|Diffusion]]
 * [[Command-Reference|Reference - commands]]
