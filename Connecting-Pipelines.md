@@ -23,6 +23,8 @@ remoteAAlocations : a struct array with the following fields:
 
 'maxstagetag': By default, we take data streams from the remote AAP `from the *last* stage at which they are outputs. However, if you want to take stream outputs from an earlier stage, specify the full stage tag here.  Leave as an empty string '' for default behaviour, or give a string (e.g., 'aamod_realign_00001').  Also can used to select streams from a particular branch of the remote AA.
 
+'checkMD5': if set to 1, we check the status of data streams at the remote location *before* the AA engine runs. If the remote data differs from the local data (determined by comparing MD5s), then we force the stages that use that remote data to re-run.  Normal behaviour (i.e., if checkMD5 is 0), is that streams are only compared right before a module is run; if that stage is already done, then we would never look at the status of the remote data.
+
 remoteAAlocations is struct array, because we can specify multiple remote locations.  Priority is given to earlier array elements, so if a data stream is found at multiple remote locations, we take that stream from the location that occurs first in the array.
 
 ## Examples
@@ -76,7 +78,8 @@ aap = buildSubjectModel(aap, [98 98], [1 2], 0, 0, 0, {'aamod_firstlevel*' 'aamo
 remotePipes = struct('host',           '', ...
                      'directory',      '/imaging/annika03/ped_coil_test/data/pedCoil/', ...
                      'allowcache',     0, ...
-                     'maxstagetag',   'aamod_norm_noss_00001');
+                     'maxstagetag',   'aamod_norm_noss_00001', ...
+                     'checkMD5',       1);
 
 % Connect this analysis to Annika's pipeline
 aap = aas_connectAApipelines(aap, remotePipes);
