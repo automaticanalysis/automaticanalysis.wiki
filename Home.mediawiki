@@ -67,6 +67,29 @@ aap.directory_conventions.rawdatadir = ‘/mridata/cbu:/mridata/csl:/mridata/cam
 % default at the moment (see aap_parameters_defaults_CBSU.xml)
 ```
 
+'''Support for NIFTI-4D images'''
+* As a default, NIFTI-3D is set. To enable NIFTI-4D, you have to specify it in the UMS:
+```matlab
+aap.options.NIFTI4D = 1; % 4D support; typical value 0
+```
+
+'''Multi-level interlinked reporting'''
+* Levels:
+ * Study (reporting second-level)
+ * Subjects (each subjects separately)
+ * Summaries:
+  * Subjects
+  * Registration
+  * First-level thresholded maps
+* Usage
+ * Based on `aap` structure
+```matlab
+aa_report(fullfile(aas_getstudypath(aap),aap.directory_conventions.analysisid));
+```
+ * If you are in the analysis folder
+```matlab
+aa_report;
+```
 
 = What's new in aa version 4? =
 '''More flexible pipelines'''
