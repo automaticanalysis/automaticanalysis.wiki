@@ -55,6 +55,15 @@ The "AA" (Automatic Analysis) software package automates the analysis of neuroim
 
 It has been developed by [http://www.cusacklab.org cusacklab.org] with contributions from others at the MRC CBU in Cambridge, UK, the Brain and Mind Institute at Western University, and the Donders Centre for Cognitive Neuroimaging
 
+= What's new in aa version 4.1? =
+'''Handling multiple DICOM sources'''
+ * Colon-separated-list (CSL) for rawdatadir:
+  .{{{#!highlight matlab numbers=off
+aap.directory_conventions.rawdatadir = ‘/mridata/cbu:/mridata/csl:/mridata/camcan’; 
+% default at the moment (see aap_parameters_defaults_CBSU.xml)
+}}}
+
+
 = What's new in aa version 4? =
 '''More flexible pipelines'''
 * Simpler to specify and so fewer opportunities to make mistakes
