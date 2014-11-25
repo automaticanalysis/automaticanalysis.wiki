@@ -57,7 +57,7 @@ It has been developed by [http://www.cusacklab.org cusacklab.org] with contribut
 
 = What's new in aa version 4.1? =
 '''Handling multiple DICOM sources'''
- * Colon-separated-list (CSL) for rawdatadir:
+* Colon-separated-list (CSL) for rawdatadir:
 ```matlab
 aap.directory_conventions.rawdatadir = ‘/mridata/cbu:/mridata/csl:/mridata/camcan’; 
 % default at the moment (see aap_parameters_defaults_CBSU.xml)
