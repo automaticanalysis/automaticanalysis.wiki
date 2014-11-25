@@ -10,7 +10,7 @@ In early 2013 the parallel engine was substantially rewritten. Previously, domai
 aa has been used with a multiple parallel engines - Condor (native implementation) and Torque using Fieldtrip's matlab qsub command. To choose, in your [[Manual#User Script|User Script]] add one of:
   aap.options.processwhere='localsingle'; % single threaded running on local machine
   aap.options.processwhere='condor'; % use Condor cluster system
-  aap.options.processwhere='qsub'; % uses Donder's code 
+  aap.options.processwhere='qsub'; % uses CBSU's code 
   aap.options.processwhere='aws'; % run on Amazon Web Services (enquire if you're interested)
 
 === Scheduling ===
