@@ -75,18 +75,18 @@ aap.options.NIFTI4D = 1; % 4D support; typical value 0
 
 '''Multi-level interlinked reporting'''
 * Levels:
- * Study (reporting second-level)
- * Subjects (each subjects separately)
- * Summaries:
-  * Subjects
-  * Registration
-  * First-level thresholded maps
+  * Study (reporting second-level)
+  * Subjects (each subjects separately)
+  * Summaries:
+    * Subjects
+    * Registration
+    * First-level thresholded maps
 * Usage
- * Based on `aap` structure
+  * Based on `aap` structure
 ```matlab
 aa_report(fullfile(aas_getstudypath(aap),aap.directory_conventions.analysisid));
 ```
- * If you are in the analysis folder
+  * If you are in the analysis folder
 ```matlab
 aa_report;
 ```
