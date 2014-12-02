@@ -88,15 +88,18 @@ aa_report;
 ```
 
 '''"Inheritable" parameter settings'''
- There is an option to have site-, user-, and/or study-specific parameter settings containing only the parameters to be overridden.
+
+There is an option to have site-, user-, and/or study-specific parameter settings containing only the parameters to be overridden.
 
 '''Input file'''
- It is possible to specify Subjects, Sessions and Events based on a text file.
+
+It is possible to specify Subjects, Sessions and Events based on a text file.
 
 '''New Modules'''
 * fMRI: First-level thresholding, PPI, Partial volume registration
 * Diffusion: Nonlinear DTI, DKI
 * FreeSurfer
+
 
 = What's new in aa version 4? =
 '''More flexible pipelines'''
