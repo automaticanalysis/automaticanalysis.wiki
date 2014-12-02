@@ -75,10 +75,11 @@ aap.options.NIFTI4D = 1; % 4D support; typical value 0
 
 '''Multi-level interlinked reporting'''
 * Levels
-  * Study (reporting second-level)
-  * Subjects (each subjects separately)
-  * Summaries:
+  * Study
+  * Subjects (within-subject reports)
+  * Summaries (between-subject reports):
     * Subjects
+    * Motion correction
     * Registration
     * First-level thresholded maps
 * Usage
