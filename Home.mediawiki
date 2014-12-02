@@ -77,7 +77,7 @@ aap.options.NIFTI4D = 1; % 4D support; typical value 0
 * Levels: Study, Subjects, Summaries
 * Summaries (between-subject reports): Subjects (within-subject reports), Motion correction, Registration, First-level thresholded maps
 
-''''Usage''''
+Usage
 * Based on `aap` structure
 ```matlab
 aa_report(fullfile(aas_getstudypath(aap),aap.directory_conventions.analysisid));
