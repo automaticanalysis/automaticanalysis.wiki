@@ -67,11 +67,13 @@ aap.directory_conventions.rawdatadir = ‘/mridata/cbu:/mridata/csl:/mridata/cam
 % default at the moment (see aap_parameters_defaults_CBSU.xml)
 ```
 
+
 '''Support for NIFTI-4D images'''
 * As a default, NIFTI-3D is set. To enable NIFTI-4D, you have to specify it in the UMS:
 ```matlab
 aap.options.NIFTI4D = 1; % 4D support; typical value 0
 ```
+
 
 '''Multi-level interlinked reporting'''
 * Levels: Study, Subjects, Summaries
@@ -87,18 +89,22 @@ aa_report(fullfile(aas_getstudypath(aap),aap.directory_conventions.analysisid));
 aa_report;
 ```
 
+
 '''"Inheritable" parameter settings'''
 
 There is an option to have site-, user-, and/or study-specific parameter settings containing only the parameters to be overridden.
+
 
 '''Input file'''
 
 It is possible to specify Subjects, Sessions and Events based on a text file.
 
+
 '''New Modules'''
 * fMRI: First-level thresholding, PPI, Partial volume registration
 * Diffusion: Nonlinear DTI, DKI
 * FreeSurfer
+
 
 
 = What's new in aa version 4? =
