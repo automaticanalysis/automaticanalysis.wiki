@@ -74,14 +74,8 @@ aap.options.NIFTI4D = 1; % 4D support; typical value 0
 ```
 
 '''Multi-level interlinked reporting'''
-* Levels
-  * Study
-  * Subjects (within-subject reports)
-  * Summaries (between-subject reports):
-    * Subjects
-    * Motion correction
-    * Registration
-    * First-level thresholded maps
+* Levels: Study, Subjects, Summaries
+* Summaries (between-subject reports): Subjects (within-subject reports), Motion correction, Registration, First-level thresholded maps
 * Usage
   * Based on `aap` structure
 ```matlab
