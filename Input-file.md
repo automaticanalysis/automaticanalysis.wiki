@@ -11,9 +11,9 @@ It is possible to specify Subjects, Sessions and Events based on a text file.  R
     * first subcell is the CBU volunteer number (without "CBU")
     * series numbers are defined in the consecutive subcells with the same order as their names in the coresponding column header
   . E.g.:
-   . | **ID** | **Age **| **Sex **| **FMRI1_Loc_Con_LDeasy_LDhard** |
-   . |--------|---------|---------|---------------------------------|
-   . |02      |29       |f        |90952_7_6_4_5                    |
+| **ID** | **Age **| **Sex **| **FMRI1_Loc_Con_LDeasy_LDhard** |
+|--------|---------|---------|---------------------------------|
+|02      |29       |f        |90952_7_6_4_5                    |
    As "pure" text:
    . ID;Age;Sex;FMRI1_Loc_Con_LDeasy_LDhard
      02;29;f;90952_7_6_4_5
