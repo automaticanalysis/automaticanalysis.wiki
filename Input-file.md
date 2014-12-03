@@ -2,7 +2,7 @@ It is possible to specify Subjects, Sessions and Events based on a text file.  R
 
  * list: text file:
   . Required format:
-   * [[attachment:Subject_List_Test.csv|a CSV file|&do=get]]: cells are separated with semicolon
+   * CSV-file: cells are separated with semicolon
    * subcells are separated with "_"
    * a header in the first line
   . Required columns (may contain more):
@@ -11,13 +11,13 @@ It is possible to specify Subjects, Sessions and Events based on a text file.  R
     * first subcell is the CBU volunteer number (without "CBU")
     * series numbers are defined in the consecutive subcells with the same order as their names in the coresponding column header
   . E.g.:
-   . {{{#!csv
-   ID;Age;Sex;FMRI1_Loc_Con_LDeasy_LDhard
-   02;29;f;90952_7_6_4_5
+   . ID;Age;Sex;FMRI1_Loc_Con_LDeasy_LDhard
+     02;29;f;90952_7_6_4_5
 }}}
    As "pure" text:
-   . ID;Age;Sex;FMRI1_Loc_Con_LDeasy_LDhard
-   . 02;29;f;90952_7_6_4_5
+   . | **ID** | **Age **| **Sex **| **FMRI1_Loc_Con_LDeasy_LDhard** |
+   . |--------|---------|---------|---------------------------------|
+   . |02      |29       |f        |90952_7_6_4_5                    |
 
  * selected_sessions: subselection of a subset of series:
   . E.g. (based on the example above): [3 4] --> LDeasy and LDhard
