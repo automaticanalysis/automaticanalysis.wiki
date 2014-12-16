@@ -1,6 +1,17 @@
-= Worked example =
-After you've downloaded and installed aa, try running an example user script on our demo dataset. This worked example and the data are [[http://cusacklab.org/downloads/aa_demo_v1.tar.gz | here (170MB)]].
-= Orientation - The components =
+= Worked example, for those that don't like manuals =
+After you've downloaded and installed aa, try running an example user script on our demo dataset. This worked example and the data are [http://cusacklab.org/downloads/aa_demo_v1.tar.gz | here (170MB)]. The data are an 8-minute block of fMRI data acquired while the subject listened to an auditory block design. They're acquired using the CMRR multiband EPI sequence, to give a whole-brain TR of 686 ms.
+
+On Linux or OS X, unzip and untar the file with
+ $ tar -xvf aa_demo_v1.tar.gz
+
+Launch matlab, put aa and SPM in path, and do
+ >> cd aa_demo/src
+ >> aa_user_demo_v1
+
+After processing, you can launch "Results" in SPM and browse to the statistics SPM.mat file in
+  aa_demo/analysis_v1/auditory/aamod_firstlevel_contrasts_00001/2014_03_29_9001/stats
+
+= aa orientation - The components =
 == Recipe: tasklist and parameters ==
 A recipe describes what needs to be done. It comprises a [[Available-Tasklists | tasklist]], which specifies the set of processing stages (or modules) that need to be executed, and a set of parameters. 
 
