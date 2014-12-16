@@ -1,4 +1,6 @@
-= The components =
+= Worked example =
+After you've downloaded and installed aa, try running an example user script on our demo dataset. This worked example and the data are [[http://cusacklab.org/downloads/aa_demo_v1.tar.gz | here (170MB)]].
+= Orientation - The components =
 == Recipe: tasklist and parameters ==
 A recipe describes what needs to be done. It comprises a [[Available-Tasklists | tasklist]], which specifies the set of processing stages (or modules) that need to be executed, and a set of parameters. 
 
