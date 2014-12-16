@@ -1,6 +1,6 @@
 [[images/aa_tight.png]]
 * [[Home|Home]]
-* [[Manual|Getting started]]
+* [[Getting-Started|Getting started]]
 * [[Available-Tasklists|Available tasklists]]
 * [[Scripting|Scripting]]
 * [[Modelling-and-Contrasts|Modelling and Contrasts]]
