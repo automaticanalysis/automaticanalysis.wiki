@@ -1,5 +1,26 @@
+= Downloading and installing aa =
+
+== Downloading the aa code ==
+There are two ways to install the aa scripts: One using Git, the other simply downloading the files.
+
+If you are new to Git, there is a bit of a learning curve, but it is probably worth it. Using Git will make it easier to update code, especially small improvements and bug fixes. Because aa is still under active development these can happen a lot! There is some [https://help.github.com introductory help on github[ and also a [http://www.git-scm.com/book/en/ git book], both of which are good resources.
+
+Once you have installed Git, you can get aa by cloning the repository on your local drive:
+ $ git clone https://github.com/rhodricusack/automaticanalysis.git
+
+This will give you an automaticanalysis directory containing the aa code.
+
+As an alternative to git, you can simply [https://github.com/rhodricusack/automaticanalysis/archive/master.zip download a zip archive of the current code]. Navigate to the main automatic analysis page ([https://github.com/rhodricusack/automaticanalysis]) and click "download ZIP".
+
+== Installing aa ==
+
+Once you have the aa files, "installing" is as simple as adding the automaticanalysis folder to your [http://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html Matlab path]. The easiest way to do this is to use the Set Path dialog box. On the Home tab, in the Environment section, click Set Path. You can then click "Add Folder" and select the automatic analysis folder.
+
+Alternatively, you can use the addpath command in Matlab (for instructions, type "help addpath" into the Matlab command prompt).
+
+
 = Worked example, for those that don't like manuals =
-After you've downloaded and installed aa, try running an example user script on our demo dataset. This worked example and the data are [http://cusacklab.org/downloads/aa_demo_v1.tar.gz | here (170MB)]. The data are an 8-minute block of fMRI data acquired while the subject listened to an auditory block design. They're acquired using the CMRR multiband EPI sequence, to give a whole-brain TR of 686 ms.
+After you've downloaded and installed aa, try running an example user script on our demo dataset. This worked example and the data are [http://cusacklab.org/downloads/aa_demo_v1.tar.gz here (170MB)]. The data are an 8-minute block of fMRI data acquired while the subject listened to an auditory block design. They're acquired using the CMRR multiband EPI sequence, to give a whole-brain TR of 686 ms.
 
 On Linux or OS X, unzip and untar the file with
  $ tar -xvf aa_demo_v1.tar.gz
@@ -330,4 +351,3 @@ One way of checking your data is to check through the images dumped in the analy
 | diagnostic_aamod_norm || Subject || SPM output from normalisation
 |-valign="top"
 |}
-
