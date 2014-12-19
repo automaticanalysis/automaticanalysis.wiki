@@ -12,6 +12,12 @@ This will give you an automaticanalysis directory containing the aa code.
 
 As an alternative to git, you can simply [https://github.com/rhodricusack/automaticanalysis/archive/master.zip download a zip archive of the current code]. Navigate to the main automatic analysis page ([https://github.com/rhodricusack/automaticanalysis]) and click "download ZIP".
 
+== Other required files ==
+
+aa provides pipeline software, but relies on other analysis packages, such as SPM. These additional software packages need to be downloaded and in your Matlab path for aa to work. You can get SPM from the SPM website: [http://www.fil.ion.ucl.ac.uk/spm/software/]
+
+If you are new to imaging or aa, it is probably sufficient to start with just SPM. Some additional functions rely on other packages, which will be apparent as you construct different analysis pipelines.
+
 == Installing aa ==
 
 Once you have the aa files, "installing" is as simple as adding the automaticanalysis folder to your [http://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html Matlab path]. The easiest way to do this is to use the Set Path dialog box. On the Home tab, in the Environment section, click Set Path. You can then click "Add Folder" and select the automatic analysis folder.
