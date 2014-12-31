@@ -1,7 +1,7 @@
 = Downloading and installing aa =
 
 == Downloading the aa code ==
-Please first fill in this quick form, so that we can gather statistics on who is using aa.
+Please first fill in [http://www.automaticanalysis.org/download-details/ this quick form], so that we can gather statistics on who is using aa.
 
 There are two ways to install the aa scripts: One using Git, the other simply downloading the files.
 
