@@ -5,7 +5,7 @@ Please first fill in [http://www.automaticanalysis.org/download-details/ this qu
 
 There are two ways to install the aa scripts: One using Git, the other simply downloading the files.
 
-If you are new to Git, there is a bit of a learning curve, but it is probably worth it. Using Git will make it easier to update code, especially small improvements and bug fixes. Because aa is still under active development these can happen a lot! There is some [https://help.github.com introductory help on github[ and also a [http://www.git-scm.com/book/en/ git book], both of which are good resources.
+If you are new to Git, there is a bit of a learning curve, but it is probably worth it. Using Git will make it easier to update code, especially small improvements and bug fixes. Because aa is still under active development these can happen a lot! There is some [https://help.github.com introductory help on github] and also a [http://www.git-scm.com/book/en/ git book], both of which are good resources.
 
 Once you have installed Git, you can get aa by cloning the repository on your local drive:
  $ git clone https://github.com/rhodricusack/automaticanalysis.git
