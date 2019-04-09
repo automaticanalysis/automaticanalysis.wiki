@@ -1,0 +1,368 @@
+= Reference =
+
+== Individual parameters ==
+Here is a list of the individual parameters. They are divided into sections, by their type (shown in bold). To fill a field, in section 5 of your user script, put:
+
+ e.g., aap.directory_conventions.rawdatadir = ’/imaging/rhodri/my_raw_data';
+
+{|
+!parameters
+!description
+!type
+!options
+|-
+|''' aap '''
+|-
+|''' &nbsp;aap.directory_conventions '''
+|-
+|&nbsp;&nbsp;aap.directory_conventions.fieldmapsdirname
+|Subdirectory in subject dir for fieldmaps
+|text
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.structdirname
+|Subdirectory in subject dir for MRI structurals
+|text
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.tmapsdirname
+|Subdirectory in subject dir for real-time T maps
+|text
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.specialseriesdirname
+|Subdirectory in subject dir for special series
+|text
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.eventsdirname
+|Subdirectory in study, subject and/or session for event files
+|text
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.rawdatadir
+|Subdirectory to find raw MRI data
+|dir
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.rawmegdatadir
+|Directory to find raw MEG data
+|dir
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.centralstore_structurals
+|Location of central store for structruals
+|dir
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.T1template
+|Location of T1 template
+|dir
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.centralstore_ssstructurals
+|Location of central store for skull stripped structurals
+|dir
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.T1sstemplate
+|Location of skull-stripped T1 template
+|dir
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.rawdataafterconversionprefix
+|Prefix of raw data after conversion from DICOM to NIFTI
+|text
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.subject_directory_format
+|Format of subject directory
+|optionlist
+|manual|CBU060500|S01
+|-
+|&nbsp;&nbsp;aap.directory_conventions.subject_filenames_format
+|Format of filenames within session directory
+|optionlist
+|manual|CBU060500|S01
+|- &nbsp;&nbsp;aap.directory_conventions.subject_directory_names
+|- &nbsp;&nbsp;aap.directory_conventions.subject_filenames
+|-
+|&nbsp;&nbsp;aap.directory_conventions.rawseries_usefileorder
+|In raw data, use number in file listing not filtering by series number
+|
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.selectechonumbers
+|Which echo numbers?
+|vector_array
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.reportname
+|Name of output from aa_report
+|file
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.stats_singlesubj
+|Directory for single subject statistics
+|dir
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.rfx
+|Directory for random effects statistics
+|dir
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.dartelsubjdirname
+|Name of DARTEL subject directory
+|dir
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.outputformat
+|Determnes format of output - currently empty, or splitbymodule
+|
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.analysisid
+|Analysis ID
+|
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.seriesoutputformat
+|sprintf formatting string to get series directory from number - at CBU is Series_%03d*; at CABI *_%d
+|text
+|
+|-
+|&nbsp;&nbsp;aap.directory_conventions.seriesnamingconvention
+|Used by aas_getseriesnumber to choose naming convention of incoming data - CBU= Series_003_MPRAGE; CABI= fmri_3_4
+|optionlist
+|CBU|CABI
+|- &nbsp;&nbsp;aap.directory_conventions.protocol_fieldmap
+|- &nbsp;&nbsp;aap.directory_conventions.protocol_structural
+|-
+|''' &nbsp;aap.options '''
+|-
+|&nbsp;&nbsp;aap.options.verbose
+|How verbose to be
+|yesno
+|
+|-
+|&nbsp;&nbsp;aap.options.copystructuraltocentralstore
+|Copy structurals to central store?
+|yesno
+|
+|-
+|&nbsp;&nbsp;aap.options.deletestructuralaftercopyingtocentralstore
+|Delete local copy of structurals 
+|yesno
+|
+|-
+|&nbsp;&nbsp;aap.options.autoidentifystructural
+|Automatically identify structurals?
+|yesno
+|
+|-
+|&nbsp;&nbsp;aap.options.autoidentifystructural_chooselast
+|Automatically select last of structurals when there is more than one?
+|yesno
+|
+|-
+|&nbsp;&nbsp;aap.options.autoidentifystructural_average
+|Average across structurals when there is more than one?
+|yesno
+|
+|-
+|&nbsp;&nbsp;aap.options.autoidentifyfieldmaps
+|Automatically identify field maps?
+|yesno
+|
+|-
+|&nbsp;&nbsp;aap.options.autoidentifytmaps
+|Automatically identify t maps?
+|yesno
+|
+|-
+|&nbsp;&nbsp;aap.options.aa_minver
+|Minimum allowed aa version
+|double
+|
+|-
+|&nbsp;&nbsp;aap.options.aa_maxver
+|Maximum allowed aa version
+|double
+|
+|-
+|&nbsp;&nbsp;aap.options.userinterface
+|User interface for checking and specifying task parameters
+|yesno
+|
+|-
+|&nbsp;&nbsp;aap.options.processinglocation
+|Where processing should happend - local vs. aws
+|
+|
+|-
+|''' &nbsp;aap.acq_details '''
+|-
+|&nbsp;&nbsp;aap.acq_details.root
+|Root path for processed data
+|dir
+|
+|-
+|&nbsp;&nbsp;aap.acq_details.numdummies
+|Number of dummy scans
+|int
+|
+|-
+|&nbsp;&nbsp;aap.acq_details.topscannumber
+|Ignore EPI scans after this one
+|int
+|
+|-
+|&nbsp;&nbsp;aap.acq_details.subjects
+|Subject details
+|
+|
+|-
+|&nbsp;&nbsp;aap.acq_details.sessions
+|Functional sessions
+|
+|
+|-
+|''' &nbsp;aap.timeouts '''
+|-
+|&nbsp;&nbsp;aap.timeouts.starting
+|timeout period for spm startup (mins)
+|
+|
+|-
+|&nbsp;&nbsp;aap.timeouts.joballocated
+|timeout period for worker prepare (mins)
+|
+|
+|-
+|&nbsp;&nbsp;aap.timeouts.busy
+|timeout period for worker job (mins)
+|
+|
+|-
+|&nbsp;&nbsp;aap.timeouts.bored
+|timeout period for bored worker (mins)
+|
+|
+|-
+|''' &nbsp;aap.tasksettings '''
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_checkparameters
+|Check user parameters
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_evaluatesubjectnames
+|Check raw data
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_make_subjects_short
+|Make short subject filenames
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_autoidentifyseries_timtrio
+|Automatically identify series numbers
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_study_init
+|aa initialise study
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_newsubj_init
+|Create subject directory
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_converttmaps
+|Converting any real time t maps
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_copystructural
+|Copying structural
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_convert_epis
+|Convert EPIs
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_realign
+|SPM motion correction
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_tsdiffana
+|run tsdiffana
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_slicetiming
+|SPM slice timing
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_coreg_noss
+|SPM coregistration
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_norm_noss
+|SPM normalise estimate parameters
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_norm_write
+|SPM normalisation write
+|
+|
+|-
+|&nbsp;&nbsp;aap.tasksettings.aamod_smooth
+|SPM smooth
+|
+|
+|}
+
+== Initialisation modules ==
+
+These modules are run every time aa_doprocessing is called, which is different from standard modules which are only executed if they haven’t already been done (as recorded by a “done_” flag).
+
+=== aamod_checkparameters.m ===
+
+Check that no new fields have been created in the aap structure by the user to trap mis-typing.
+
+=== aamod_make_subjects_short ===
+
+EPI filenames are short versions of subject number – either session code (e.g., CBU030207) or ordinal labels (e.g., S03) if specified in directory_conventions. This module makes these shorter filenames.
+
+=== aamod_evaluatesubjectnames ===
+
+Evaluates any wildcards in the subject names.
+
+=== aamod_autoidentifyseries.m ===
+THIS IS NO LONGER AN INITIALISATION MODULE, BUT A FULL MODULE TO BE ADDED TO YOUR TASKLIST.
+Identifies data series in the raw data that correspond to fieldmaps, MPRAGE structurals and realtime T maps. For speed, stored in .mat file in subject directory the first time, and loaded from this thereafter.
+
+== Modules & helper functions ==
+
+All of the work is done by a set of modules, each of which performs an individual processing stage. These modules are described below. Each will only be executed if they haven’t been done already, as signified by a “done_” flag.
+
+For a reference guide to individual modules (see aa_modules) and helper functions (see aa_engine), you should now go to these automatically generated [http://www.cambridgeneuroimaging.com/autoDoc/index.html pages].
+
+=== aa_benchmark ===
+
+Tells you how long each stage took to run (in seconds).
+
+=== aa_report ===
+
+Produces a HTML report describing your study.
