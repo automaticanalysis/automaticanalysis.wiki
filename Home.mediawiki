@@ -1,5 +1,5 @@
 = What is aa, and why use it? =
-Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab. It provides scriptable access to many popular imaging packages such as SPM, FSL, Freesurfer, and third party toolboxes like CONN. The primary features include:
+Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab. It provides scriptable access to many popular imaging packages such as SPM, FSL, Freesurfer, and CONN, as well as a variety of thirdparty SPM toolboxes. The primary features include:
 
 *'''Automatic'''. Virtually automatic analysis: full group-level statistics using a [[Available-Tasklists|typical fMRI recipe]] with minimal coding
 *'''Flexible control'''. Users new to neuroimaging are directed to what is essential with other settings taking sensible defaults. More experienced users can easily change a range of settings, and advanced users can modify components of the system to change any behaviour.
