@@ -1,11 +1,3 @@
-= UPDATE =
-
-Please, be aware that this wiki is not updated anymore; therefore, some information might be outdated and the links might be broken.
-
-The new website at http://automaticanalysis.github.io is now live and should be the primary point of reference.
-
-Please, consult with this wiki only when you do not find the desired information at http://automaticanalysis.github.io.
-
 = What is aa, and why use it? =
 Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab. It supports SPM 5/8 and some functions from FSL. 
 
