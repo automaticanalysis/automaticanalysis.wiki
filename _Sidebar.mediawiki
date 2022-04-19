@@ -1,4 +1,4 @@
-[[images/aa_tight.png]]
+
 * [[Home|Home]]
 * [[Getting-Started|Getting started]]
 * [[Available-Tasklists|Available tasklists]]
