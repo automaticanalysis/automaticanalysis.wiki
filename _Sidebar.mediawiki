@@ -11,7 +11,7 @@
 * [[XML-Inheritance|Reference - XML Inheritance]]
 * [[Branched-Tasklists|Reference - branched tasklists]]
 * [[Connecting Pipelines|Reference - connecting pipelines]]
-* [[Parallel|Reference - multicore and cluster use]]
+* [[Parallel|Reference - parallel processing]]
 * [[Diffusion|Reference - diffusion]]
 * [[Command-Reference|Reference - commands]]
 * [[Module-Reference|Reference - modules]]
