@@ -1,7 +1,7 @@
 = What is aa, and why use it? =
 Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab. It provides scriptable access to many popular imaging packages such as SPM, FSL, Freesurfer, and CONN, as well as a variety of thirdparty SPM toolboxes. The primary features include:
 
-*'''Automatic'''. Virtually automatic analysis: full group-level statistics using a [[Available-Tasklists|typical fMRI recipe]] with minimal coding
+*'''Automatic'''. Virtually automatic analysis: full group-level statistics using a typical fMRI recipe with minimal coding
 *'''Flexible control'''. Users new to neuroimaging are directed to what is essential with other settings taking sensible defaults. More experienced users can easily change a range of settings, and advanced users can modify components of the system to change any behaviour.
 *'''Restartable'''. If AA stops for any reason, restarting it will make it begin at the stage where it left off.
 *'''Parallel processing'''. Where multiple machines are available, AA jobs can seamlessly be distributed across them.
@@ -9,5 +9,16 @@ Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab
 *'''Minimal overhead'''. To run an analysis, you only need one short script, and access to the aa library, which is typically installed in a central location at each site as a read-only directory structure. Individual settings can then be changed, new files added or files overridden. This means that the number of scripts for each new fMRI study is kept minimal, making it easier to track down what happened at a later date.
 *'''Easy to maintain''' The code components are stored in a github repository, such that changes and new components can be easily be released and updated.
 *'''Record keeping'''. Unlike SPM used from the GUI, the system records all parameters used, and allows easy recreation of a dataset from the raw data at a later date.
-*'''Modular, with simple interface'''. Matlab programmers can easily write new [[Manual |modules]] and incorporate them into the processing stream.
+*'''Modular, with simple interface'''. Matlab programmers can easily write new modules and incorporate them into the processing stream.
 *'''Support for EEG & MEG as well as FMRI'''. Exploit the power of SPM's unique source localisation and multiple comparisons correction.
+
+
+
+= Organization of the Documentation =
+
+The aa documentation is organized into three parts. The first is a tutorial-style introduction that covers installation, parameter file setup, and scripting your first pipeline. The tutorial uses the auditory example that is included in the SPM manual (Chapter 30, as of this writing). The second part is a list of frequently-asked questions. These were selected to provide a broad overview of commonly-used aa features in the shortest amount of time. The final part of the documentation is a collection of reference pages. These cover aa in detail, expanding on many topics introduced in the tutorial and FAQ.
+
+If you are new to Automatic Analysis, we recommend you work through the tutorial to get you started, and at least skim the FAQ so that you know what topics you may need to revisit as you begin to use aa for your own work. The reference pages provide details you might not require immediately, but can refer to as needed for in-depth coverage of a specific aa feature.
+
+Links to the documentation sections are provided in the sidebar.
+
