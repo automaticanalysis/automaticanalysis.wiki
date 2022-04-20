@@ -1,6 +1,7 @@
 
 * [[Home|Home]]
 * [[Tutorial|Tutorial Introduction]]
+* [[FAQ|Frequently Asked Questions]]
 * [[Getting-Started|Getting started]]
 * [[Available-Tasklists|Reference - example tasklists]]
 * [[Scripting|Reference - scripting]]
