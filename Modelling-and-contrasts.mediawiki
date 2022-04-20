@@ -1,11 +1,9 @@
-aa version 4 has a new method for the efficient specification of models and contrasts, which reduces or eliminates the need for Matlab programming.
-
 To analyse fMRI data, a multiple regression model is typically set up for each subject, which tries to explain the pattern of BOLD activity at each voxel by a combination of modelled hemodynamic responses (e.g., to the stimuli, responses, or particular cognitive demands). Specifying the model involves specifying the onset and duration of each of the occurrences of the events you wish to model. 
 
-Two aa modules, '''aamod_firstlevel_model.m''' and '''aamod_firstlevel_contrasts.m''' are used.  In aa version 3, it was necessary to customise these, but this is usually no longer necessary, as all the description of the model is now separated into the task settings for the modules. 
+Two aa modules, '''aamod_firstlevel_model.m''' and '''aamod_firstlevel_contrasts.m''' are used.  It is occasionally necessary to customise these, but this is usually not necessary as all the description of the model is now separated into the task settings for the modules. 
 
 = First level modelling =
-The first thing you need to do is choose a tasklist that contains modelling. For example, [http://imaging.mrc-cbu.cam.ac.uk/svn/aa/versions/release-4.0-beta/aa_recipes_and_parametersets/aap_tasklist_fmri_noslicetiming_cbu32channel_withmodel.xml this tasklist] includes the lines
+The first thing you need to do is a tasklist that contains modelling modules. For first-level modeling, include this block:
 ```xml
             <!-- Modelling. Now no need to make local copies of first or second level .m files -->            
             <module><name>aamod_firstlevel_model</name></module>
@@ -157,4 +155,4 @@ If you have a number of blocks of a similar design, and wish to apply the same c
 ```
 
 == Modifying settings in the tasklist ==
-As for modelling, if the settings change in the course of your tasklist, for example in a branched analysis, you may want to change the settings in your tasklist by adding an "<extraparameters>" section to the <module> element in question. An example (for smoothing, not contrasts) is [http://imaging.mrc-cbu.cam.ac.uk/svn/aa/versions/release-4.0-beta/aa_recipes_and_parametersets/aap_tasklist_branching_example3.xml here].
+As for modelling, if the settings change in the course of your tasklist, for example in a branched analysis, you may want to change the settings in your tasklist by adding an "<extraparameters>" section to the <module> element in question. Refer to several of the example tasklists included in the aa distribution.
