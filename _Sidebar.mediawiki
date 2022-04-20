@@ -3,6 +3,7 @@
 * [[Tutorial|Tutorial Introduction]]
 * [[FAQ|Frequently Asked Questions]]
 * [[Getting-Started|Getting started]]
+* [[Reference---Pipeline-Specification|Getting started]]
 * [[Available-Tasklists|Reference - example tasklists]]
 * [[Scripting|Reference - scripting]]
 * [[Modelling-and-Contrasts|Reference - modelling and Contrasts]]
