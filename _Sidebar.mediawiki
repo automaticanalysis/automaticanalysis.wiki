@@ -5,6 +5,7 @@
 * [[Getting-Started|Reference - aa installation]]
 * [[Example-Scripts|Reference - example scripts]]
 * [[Reference---Pipeline-Specification|Reference - pipeline specification]]
+* [[Stream-Reference|Reference - streams]]
 * [[Modelling-and-Contrasts|Reference - modelling and contrasts]]
 * [[Non-BIDS-Input|Reference - DICOM or NifTi input]]
 * [[Branched-Tasklists|Reference - branched tasklists]]
@@ -13,4 +14,4 @@
 * [[Diffusion|Reference - diffusion analysis]]
 * [[Command-Reference|Reference - aap struct fields]]
 * [[Module-Reference|Reference - module list]]
-* [[Stream-Reference|Reference - streams]]
+
