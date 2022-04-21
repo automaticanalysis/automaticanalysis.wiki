@@ -1,20 +1,16 @@
 To analyse fMRI data, a multiple regression model is typically set up for each subject, which tries to explain the pattern of BOLD activity at each voxel by a combination of modelled hemodynamic responses (e.g., to the stimuli, responses, or particular cognitive demands). Specifying the model involves specifying the onset and duration of each of the occurrences of the events you wish to model. 
 
-Two aa modules, '''aamod_firstlevel_model.m''' and '''aamod_firstlevel_contrasts.m''' are used.  It is occasionally necessary to customise these, but this is usually not necessary as all the description of the model is now separated into the task settings for the modules. 
-
 = First level modelling =
-The first thing you need to do is a tasklist that contains modelling modules. For first-level modeling, include this block:
+For first-level modeling, the following modules must appear in your tasklist:
 ```xml
-            <!-- Modelling. Now no need to make local copies of first or second level .m files -->            
             <module><name>aamod_firstlevel_model</name></module>
             <module><name>aamod_firstlevel_contrasts</name></module>
             <module><name>aamod_secondlevel_model</name></module>
 ```
-You may also add these modules to a tasklist that doesn't have them using the aas_addtask command in your user script.
 
-As with all other task settings for modules, you may change them in one of three ways, which we go through in turn.
+Settings for the modules may be set in one of three ways:
 
-== With Matlab in your user script ==
+=== 1) Specifying module settings in the userscript  ===
 You may set up the model details using Matlab code in your user script. You can specify a single model which applies to all subjects and sessions, or be more specific, with multiple models. aa first checks for a subject & session specific model, then one with a wildcard in subject or session, the one with a wildcard in both. This means that if all but one of your subjects are the same, you may use a wildcard, then override for the single subject that is different.
 
 To add a single type of event, in your user script, add lines like
@@ -40,7 +36,7 @@ ons=[0:15:75];
 dur=7.5;
 aap=aas_addevent(aap,'aamod_firstlevel_model','CBU110011','avtask','AuditoryStimulus',ons,dur,parametric);
 ```
-== Modifying XML directly ==
+=== 2) Changing module settings in the module header ===
 You may also specify the design by modifying the .xml in the aamod_firstlevel_model.xml directly. As a simple example:
 ```xml
      <model>
@@ -99,8 +95,8 @@ Sometimes the events are the same in every subject, and so a single model can be
 ```
 Where both a wildcard and more specific model are provided for a given subject, the more specific one is used. The order of checking is: (1) subject & session specified; (2) either subject or session specified, and a wildcard for the other; (3) wildcards for both subject & session. This way, if you have mostly used the same design, but one subject isn't the same, you can just override the definitions for this one subject.
 
-== Modifying settings in the tasklist ==
-If the settings change in the course of your tasklist, for example in a branched analysis, you may want to change the settings in your tasklist by adding an "<extraparameters>" section to the module in question. An example (for smoothing, not modelling) is [http://imaging.mrc-cbu.cam.ac.uk/svn/aa/versions/release-4.0-beta/aa_recipes_and_parametersets/aap_tasklist_branching_example3.xml here].
+=== 3) Specifying module settings in the tasklist  ===
+If the settings change in the course of your tasklist, for example in a branched analysis, you may want to change the settings in your tasklist by adding an "<extraparameters>" section to the module in question. See the tasklists provided in the aa distribution for examples.
 
 = First Level Contrasts =
 == With Matlab in your user script ==
