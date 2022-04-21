@@ -7,7 +7,6 @@
 * [[Reference---Pipeline-Specification|Reference - pipeline specification]]
 * [[Modelling-and-Contrasts|Reference - modelling and contrasts]]
 * [[Non-BIDS-Input|Reference - DICOM or NifTi input]]
-* [[XML-Inheritance|Reference - XML Inheritance]]
 * [[Branched-Tasklists|Reference - branched tasklists]]
 * [[Connecting Pipelines|Reference - connecting pipelines]]
 * [[Parallel|Reference - parallel processing]]
