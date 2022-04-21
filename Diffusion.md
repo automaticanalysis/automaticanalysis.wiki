@@ -22,12 +22,3 @@ This will use the model described in Jbabdi et al. MRM 2012, where the diffusion
 Outputs: seed voxels to voxels in target2 mask space matrix. It saves a matrix where the rows represent seed voxels and the columns are the tract distributions for each seed voxel. The lookup tables are also saved to you can convert the rows of the matrix into 3D volumes.
 * **aamod_diffusion_probtrackxsummarize_indv**: Get the results of probtrackx (diffusion space) of each participant, merge the different splits and transform them to the MNI space.
 * **aamod_diffusion_probtrackxsummarize_group**: This averages the seed-to-target connectivity images across subjects, which we've used for visualization.
-
-## Branching
-The example tasklist uses a branched pipeline, so that it is easy to duplicate the branch and repeat the analysis for different seed and target ROIs. The modules in this branch are as follows.
-
-## Spatial normalization with SPM
-As they're using FSL for diffusion analysis, diffusion pipelines often use FSL for normalization. However, we've used SPM, so that the pipeline results can be more easily compared with fMRI results processed using SPM/aa.
-
-_Blame: The first version of the diffusion pipeline was written by Rhodri Cusack and Leire Zubiaurre-Elorza in Summer/Fall 2013._
- 
