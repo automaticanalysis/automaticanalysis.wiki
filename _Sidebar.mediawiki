@@ -6,7 +6,7 @@
 * [[Getting-Started|Reference - aa installation]]
 * [[Reference---Pipeline-Specification|Reference - pipeline specification]]
 * [[Modelling-and-Contrasts|Reference - modelling and contrasts]]
-* [[Input-file|Reference - input files]]
+* [[Non-BIDS-Input|Reference - DICOM or NifTi input]]
 * [[XML-Inheritance|Reference - XML Inheritance]]
 * [[Branched-Tasklists|Reference - branched tasklists]]
 * [[Connecting Pipelines|Reference - connecting pipelines]]
