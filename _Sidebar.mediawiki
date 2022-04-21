@@ -9,7 +9,7 @@
 * [[Non-BIDS-Input|Reference - DICOM or NifTi input]]
 * [[Branched-Tasklists|Reference - branched tasklists]]
 * [[Connecting Pipelines|Reference - connecting pipelines]]
-* [[Parallel|Reference - parallel processing]]
+* [[Parallel|Reference - cluster processing]]
 * [[Diffusion|Reference - diffusion]]
 * [[Command-Reference|Reference - commands]]
 * [[Module-Reference|Reference - modules]]
