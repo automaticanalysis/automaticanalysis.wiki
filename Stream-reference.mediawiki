@@ -47,4 +47,4 @@ Within the module, you may refer to the stream either by its qualified name (use
 
 Streams may contain be input and output by many modules. The "epi" data, for example is passed along through all of the modules in the preprocessing. It changes in form along the way - being motion corrected, for example, or normalised. The advantage of a common name for all of these different stages is that it makes it easy to reorder your modules - to execute a model on the unnormalised rather than normalised data, for example, just by putting aamod_firstlevel_module before aamod_norm_write.
 
-There are many other streams - check the <inputstreams> and <outputstreams> sections of the .xml files of the modules.
+There are many other streams - see the ''inputstreams'' and ''outputstreams'' blocks in the module .xml files.
