@@ -11,7 +11,7 @@
 * [[Connecting Pipelines|Reference - connecting pipelines]]
 * [[Parallel|Reference - cluster processing]]
 * [[Diffusion|Reference - diffusion]]
-* [[Command-Reference|Reference - commands]]
+* [[Command-Reference|Reference - aap struct fields]]
 * [[Module-Reference|Reference - modules]]
 * [[Stream-Reference|Reference - streams]]
 * [[Dependency-Reference|Reference - dependencies]]
