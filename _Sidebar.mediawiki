@@ -3,7 +3,6 @@
 * [[Tutorial|Tutorial Introduction]]
 * [[FAQ|Frequently Asked Questions]]
 * [[Getting-Started|Reference - aa installation]]
-* [[Example-Scripts|Reference - example scripts]]
 * [[Reference---Pipeline-Specification|Reference - pipeline specification]]
 * [[Modelling-and-Contrasts|Reference - modelling and contrasts]]
 * [[Stream-Reference|Reference - working with streams]]
@@ -14,4 +13,5 @@
 * [[Diffusion|Reference - diffusion analysis]]
 * [[Command-Reference|Reference - aap struct fields]]
 * [[Module-Reference|Reference - module list]]
+* [[Example-Scripts|Reference - example scripts]]
 
