@@ -1,9 +1,8 @@
 = Reference =
 
-== Individual parameters ==
-Here is a list of the individual parameters. They are divided into sections, by their type (shown in bold). To fill a field, in section 5 of your user script, put:
+== aap structure fields ==
+The following table includes aap structure fields that are commonly set in the userscript or parameter file, organized by type.
 
- e.g., aap.directory_conventions.rawdatadir = ’/imaging/rhodri/my_raw_data';
 
 {|
 !parameters
@@ -332,37 +331,3 @@ Here is a list of the individual parameters. They are divided into sections, by 
 |
 |
 |}
-
-== Initialisation modules ==
-
-These modules are run every time aa_doprocessing is called, which is different from standard modules which are only executed if they haven’t already been done (as recorded by a “done_” flag).
-
-=== aamod_checkparameters.m ===
-
-Check that no new fields have been created in the aap structure by the user to trap mis-typing.
-
-=== aamod_make_subjects_short ===
-
-EPI filenames are short versions of subject number – either session code (e.g., CBU030207) or ordinal labels (e.g., S03) if specified in directory_conventions. This module makes these shorter filenames.
-
-=== aamod_evaluatesubjectnames ===
-
-Evaluates any wildcards in the subject names.
-
-=== aamod_autoidentifyseries.m ===
-THIS IS NO LONGER AN INITIALISATION MODULE, BUT A FULL MODULE TO BE ADDED TO YOUR TASKLIST.
-Identifies data series in the raw data that correspond to fieldmaps, MPRAGE structurals and realtime T maps. For speed, stored in .mat file in subject directory the first time, and loaded from this thereafter.
-
-== Modules & helper functions ==
-
-All of the work is done by a set of modules, each of which performs an individual processing stage. These modules are described below. Each will only be executed if they haven’t been done already, as signified by a “done_” flag.
-
-For a reference guide to individual modules (see aa_modules) and helper functions (see aa_engine), you should now go to these automatically generated [http://www.cambridgeneuroimaging.com/autoDoc/index.html pages].
-
-=== aa_benchmark ===
-
-Tells you how long each stage took to run (in seconds).
-
-=== aa_report ===
-
-Produces a HTML report describing your study.
