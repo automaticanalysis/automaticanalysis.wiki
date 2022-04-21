@@ -3,7 +3,7 @@
 * [[Tutorial|Tutorial Introduction]]
 * [[FAQ|Frequently Asked Questions]]
 * [[Example-Scripts|Example scripts]]
-* [[Getting-Started|Getting started]]
+* [[Getting-Started|Reference - aa installation]]
 * [[Reference---Pipeline-Specification|Reference - pipeline specification]]
 * [[Scripting|Reference - scripting]]
 * [[Modelling-and-Contrasts|Reference - modelling and contrasts]]
