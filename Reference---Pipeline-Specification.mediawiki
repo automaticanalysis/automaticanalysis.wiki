@@ -4,11 +4,10 @@ Regardless of task (task-based, resting state, VBM) or imaging modality (fMRI, m
 
 == The modules ==
 
-Processing in aa is implemented though over 200 ''modules'' each of which performing a specific analysis task. The task may be performed once per study, one per subject or once per session. Some of these modules are described in more detail below (and a complete list is provided elsewhere in the documentation). All modules have a name that begins "aamod_" (e.g., aamod_realign). There are a few modules that process your input parameters or perform setup tasks which are run every time you launch an aa analysis. These are called "initialisation modules".
+Processing in aa is implemented though over 200 ''modules'' each of which performing a specific analysis task. The task may be performed once per study, one per subject or once per session. A complete list of the currently-implemented modules is provided elsewhere in the documentation (see the sidebar). All modules have a name that begins "aamod_" (e.g., aamod_realign). There are a few modules that process your input parameters or perform setup tasks which are run every time you launch an aa analysis. These are called "initialisation modules".
 
 Most of the aa modules perform processing of the data, taking one or more input and producing one or more output. Some examples the should be familiar if you have worked in functiona MRI are aamod_realign, aamod_slicetiming, and aamod_smooth.
 
-To see a brief description of more modules, go to "Reference - Modules" from the sidebar on the top right of this page. Or, see the comments in the .m files of the aamod_* files in the aa_modules directory of the code.
 
 == The aa engine ==
 
@@ -61,8 +60,7 @@ aap=aas_addsession(aap,'movie');
 % How many dummies?
 aap.acq_details.numdummies=0;
 
-% SITE-SPECIFIC CONFIGURATION
-aap=aas_localconfig(aap);
+% location of the data
 aap.directory_conventions.rawdatadir='/path/to/bigdisk/data';
 
 % Do processing
@@ -173,19 +171,10 @@ The aap.spm.defaults structure gets copied into the GLOBAL “defaults” variab
 
 === (3) Modifying the tasklist ===
 
-It can also be convenient to modify settings in the tasklist. In this way, they can change value half way through an analysis - for example, on one branch of a branched analysis. An example of this is here
-[http://imaging.mrc-cbu.cam.ac.uk/svn/aa/versions/release-4.0-beta/aa_recipes_and_parametersets/aap_tasklist_branching_example3.xml]
+You may also modify settings in the tasklist.
 
 = Running the analysis =
 
-Once you’ve started a Matlab/SPM session, type at the Matlab prompt the following to add the Automatic Analysis paths:
-
-```matlab
- >> aa_ver5
-```
-
-Type the name of your userscript to run it. When it starts, aa runs several checks - warnings here give you advanced notice that your script may have problems at some later stage.
+Once you’ve started a Matlab/SPM session, type the name of your userscript to run it. When it starts, aa runs several checks - warnings here give you advanced notice that your script may have problems at some later stage.
 
 Although the processing is automated, this doesn’t mean that things will never go wrong. Your data may have a problem – scanning glitches or excessive subject movement, for example – or there may be something wrong with the analysis. Just as you would when doing it by hand, you should check your data at various stages.
-
-For a guided example of userscript and tasklist implementation, see the aa tutorial in the sidebar link. 
