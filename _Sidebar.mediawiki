@@ -10,7 +10,7 @@
 * [[Branched-Tasklists|Reference - branched tasklists]]
 * [[Connecting Pipelines|Reference - connecting pipelines]]
 * [[Parallel|Reference - cluster processing]]
-* [[Diffusion|Reference - diffusion]]
+* [[Diffusion|Reference - diffusion analysis]]
 * [[Command-Reference|Reference - aap struct fields]]
 * [[Module-Reference|Reference - module list]]
 * [[Stream-Reference|Reference - streams]]
