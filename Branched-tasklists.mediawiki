@@ -1,16 +1,5 @@
 Automatic Analysis offers branched tasklists, wherein the analysis pipeline splits at some point into two or more parts. This makes it easy to explore alternative processing without having to write separate scripts. For example, you could evaluate whether doing motion correction or slice timing first is best. Or, you could compare two first level models. Or you could branch twice, and do these two things together.
 
-== Selecting a subset of sessions for some branches ==
-If you wish some part of your tasklist to be only run on a subset of the sessions you specify, use the following syntax:
-```xml
-...
-<module>
-  <branch>
-    <selected_sessions>attention eyemovements</selected_sessions>
-    ... modules for to be only executed on these two sessions ...
-  </branch>
-</module>
-```
 
 where the ''<selected_sessions>'' tag may be either names of one or more sessions separated by [space] or a list of sessions numbers.
 
@@ -124,6 +113,17 @@ You may add as many nested branches as you wish. This example includes double br
         </main>
     </tasklist>
 </aap>
+```
+== Selecting a subset of sessions for some branches ==
+If you wish some part of your tasklist to be only run on a subset of the sessions you specify, use the following syntax:
+```xml
+...
+<module>
+  <branch>
+    <selected_sessions>attention eyemovements</selected_sessions>
+    ... modules for to be only executed on these two sessions ...
+  </branch>
+</module>
 ```
 
 Several examples of branched tasklists are provided in the "examples" directory in the aa code repository.
