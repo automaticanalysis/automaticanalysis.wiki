@@ -1,19 +1,18 @@
-## How?
-Put aas_connectAApipelines(...) in your user script, after you have added your subjects and sessions.  Examples are shown below.
+Connecting pipelines is similar to creating a branched tasklist in that you can direct processing streams from a common pipeline (e.g., common preprocessing stages), to multiple different analyses.  However, this method is more flexible, and offers a few unique advantages:
 
-## Why?
-Connecting pipelines is similar to creating a [branched tasklist](https://github.com/rhodricusack/automaticanalysis/wiki/Branched-tasklists), such that you can direct AA streams from a common pipeline (e.g., common preprocessing stages), to multiple different analyses.  However, this method is more flexible, and offers a few unique advantages:
+* The **local** pipeline (i.e., the new one) can live in a different location than the **remote** pipeline (i.e., the one that has already been run).  They can be in different folders/drives on the same computer, or even on different machines that are accessible via SSH.  This feature can be used, for example, to easily and seamlessly connect preprocessed data from central repository to any number of individual analyses on remote machines, without having to manually copy and import data.  Therefore, local pipelines are automatically aware if the remote data streams have changed, and will re-run any stages that depend on those data.  Also, local pipelines can never cause earlier stages in the remote pipeline to be re-run (there are rare cases where this can happen if all the modules are in a single pipeline).
 
-* The **local** pipeline (i.e., the new one) can live in a different location than the **remote** pipeline (i.e., the one that has already been run).  They can be in different folders/drives on the same computer, or even on different machines that are accessible via [SSH](http://cusacklabcomputing.blogspot.ca/2012/03/quicker-ssh-config-files-and-automatic.html).  This feature can be used, for example, to easily and seamlessly connect preprocessed data from central repository to any number of individual analyses on remote machines, without having to manually copy and import data.  Therefore, local pipelines are automatically aware if the remote data streams have changed, and will re-run any stages that depend on those data.  Also, local pipelines can never cause earlier stages in the remote pipeline to be re-run (there are rare cases where this can happen if all the modules are in a single pipeline).
+* Local pipelines can connect to multiple remote pipelines; this allows you to collect data streams from multiple different locations and analyses into a single new analysis.  For example, I might want to take new segmentation data from one location (e.g., an analysis on my computer), apply the normalization parameters to preprocessed EPI data from the central storage, and run it on my local machine.  One caveat  is that each of the unique remote pipelines must contain all the subjects and sessions that you wish to process in the local pipeline. 
 
-* Local pipelines can connect to multiple remote pipelines; this allows you to collect data streams from multiple different locations and analyses into a single new analysis.  For example, I might want to take new segmentation data from one location (e.g., an analysis on Rhodri's computer), apply the normalization parameters to preprocessed EPI data from the central storage, and run it on my local machine.  One caveat (for now!) is that each of the unique remote pipelines must contain all the subjects and sessions that you wish to process in the local pipeline. 
-
-* Local pipelines can select a **subset** of subjects and sessions.  This should be self-explanatory... we often wish to run an analysis on only some subjects, or on some runs of data, without having to copy and import individual data streams.
+* Local pipelines can select a **subset** of subjects and sessions.  This should be self-explanatory: we often wish to run an analysis on only some subjects, or on some runs of data, without having to copy and import individual data streams.
 
 ## Usage
+
+The aa function aas_connectAApipelines is used to connect pipelines. The general format is as follows:
+ 
 `aap = aas_connectAApipelines(aap, remoteAAlocations);`
 
-remoteAAlocations : a struct array with the following fields:
+where remoteAAlocations is a struct array with the following fields:
 
 'host': The IP address of the remote machine. Leave this as an empty string '' if the remote location is on the local machine.  SSH keys must be set up in advance to use this feature (see the WIKI).
 
@@ -27,7 +26,9 @@ remoteAAlocations : a struct array with the following fields:
 
 remoteAAlocations is struct array, because we can specify multiple remote locations.  Priority is given to earlier array elements, so if a data stream is found at multiple remote locations, we take that stream from the location that occurs first in the array.
 
-## Examples
+Call aas_connectAApipelines(...) in your userscript after you have added your subjects and sessions. An example is provided below.
+
+## Example
 
 Configuration of aas_connectAApipelines() is done entirely in your user script.  Selecting subsets of subjects and sessions is accomplished by specifying these as you would normally; only those subjects and sessions listed in the local AA are transferred from the remote location.
 ```
