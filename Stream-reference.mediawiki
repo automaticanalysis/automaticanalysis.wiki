@@ -1,11 +1,15 @@
-aa4 builds a precise description of what data is needed by each module, and what outputs it produces. It does this using the concept of "streams". In a module's .xml file, it specifies what inputs it needs like this:
+=== The Stream Concept ===
+
+Automatic Analysis uses an abstraction of the data processed by each module called a stream. This includes both the input required by a module and the output it generates. 
+
+In a module's .xml file, inputs are specified as inputstreams:
 ```xml
             ﻿<inputstreams>
                 <stream>epi</stream>  
             </inputstreams>
 ```
 
-It then specifies its outputs like this
+Module outputs are specified as a list of outputstreams:
 ```xml
             <outputstreams>
                 <stream>realignment_parameter</stream>
@@ -13,13 +17,9 @@ It then specifies its outputs like this
                 <stream>epi</stream>
             </outputstreams>
 ```
-aa uses this to calculate which modules are dependent on which other modules. Within their matlab code, modules can fetch a list of the files that correspond to a given stream using lines like this:
- structfn=aas_getfiles_bystream(aap,subjnum,'structural');
+aa uses this to calculate which modules are dependent on which other modules. <br>
 
-They then specify their outputs using lines like this:
- aap=aas_desc_outputs(aap,subjnum,'structural',newstructfn);
-
-== Qualified stream inputs ==
+=== Qualified stream inputs ===
 You may not always want the input stream to come from the last module that output it. Sometimes, for example, you might want to get the epis from an earlier stage, or to compare the epis before and after a given stage.
 
 You may now set up more complex pipelines by qualifying inputs to a module in the xml (or programatically) like this: 
@@ -30,7 +30,7 @@ You may now set up more complex pipelines by qualifying inputs to a module in th
 ```
 Within the module, you may refer to the stream either by its qualified name (useful if there is more than one - say epis from to different stages) or by its abbreviated name (just epi) if there is only one.
 
-== List of streams ==
+=== Some example streams ===
 
 {|
 |+
