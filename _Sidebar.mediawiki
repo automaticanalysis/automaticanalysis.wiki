@@ -14,4 +14,3 @@
 * [[Command-Reference|Reference - aap struct fields]]
 * [[Module-Reference|Reference - module list]]
 * [[Stream-Reference|Reference - streams]]
-* [[Scripting|Reference - custom module development]]
