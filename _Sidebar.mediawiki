@@ -12,6 +12,6 @@
 * [[Parallel|Reference - cluster processing]]
 * [[Diffusion|Reference - diffusion analysis]]
 * [[Command-Reference|Reference - aap struct fields]]
-* [[Module-Reference|Reference - module list]]
+* [[Module-Reference|Reference - aa module list]]
 * [[Example-Scripts|Reference - example scripts]]
 
