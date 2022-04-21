@@ -22,3 +22,5 @@ If you are new to Automatic Analysis, we recommend you work through the tutorial
 
 Links to the documentation sections are provided in the sidebar.
 
+UPDATE (April 2022) : The documentation is currently undergoing an overhaul. The content listed here may be unreliable until changes are complete.
+
