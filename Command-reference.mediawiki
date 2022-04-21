@@ -1,6 +1,4 @@
-= Reference =
-
-== aap structure fields ==
+= aap structure fields =
 The following table includes aap structure fields that are commonly set in the userscript or parameter file, organized by type.
 
 
