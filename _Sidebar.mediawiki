@@ -5,7 +5,6 @@
 * [[Example-Scripts|Example scripts]]
 * [[Getting-Started|Reference - aa installation]]
 * [[Reference---Pipeline-Specification|Reference - pipeline specification]]
-* [[Scripting|Reference - scripting]]
 * [[Modelling-and-Contrasts|Reference - modelling and contrasts]]
 * [[Input-file|Reference - input files]]
 * [[XML-Inheritance|Reference - XML Inheritance]]
@@ -17,3 +16,4 @@
 * [[Module-Reference|Reference - modules]]
 * [[Stream-Reference|Reference - streams]]
 * [[Dependency-Reference|Reference - dependencies]]
+* [[Scripting|Reference - custom module development]]
