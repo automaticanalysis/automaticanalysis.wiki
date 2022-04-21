@@ -1,7 +1,7 @@
-Version 4 allows for more complex tasklist designs. In particular, it allows for branched tasklists, where the analysis pipeline splits at some point into two or more parts. As an example, you could evaluate whether doing motion correction or slice timing first is best. Or, you could compare two first level models. Or you could branch twice, and do these two things together.
+Automatic Analysis offers branched tasklists, wherein the analysis pipeline splits at some point into two or more parts. This makes it easy to explore alternative processing without having to write separate scripts. For example, you could evaluate whether doing motion correction or slice timing first is best. Or, you could compare two first level models. Or you could branch twice, and do these two things together.
 
 == Selecting a subset of sessions for some branches ==
-If you wish some part of your tasklist to be only run on a subset of the sessions you specify, you may used syntax like this
+If you wish some part of your tasklist to be only run on a subset of the sessions you specify, use the following syntax:
 ```xml
 ...
 <module>
@@ -14,12 +14,9 @@ If you wish some part of your tasklist to be only run on a subset of the session
 
 where the ''<selected_sessions>'' tag may be either names of one or more sessions separated by [space] or a list of sessions numbers.
 
-== aap_tasklist_branching_example1.xml ==
-Here is the first of two branching examples, available in the aa_recipes_and_parametersets directory. It is on the [http://imaging.mrc-cbu.cam.ac.uk/svn/aa/versions/release-4.0-beta/aa_recipes_and_parametersets/aap_tasklist_branching_example1.xml SVN here.] In the following example, note the ''<module>'' tags around the two ''<branch>'' structures
+=== Example 1 ===
+Here is the first of two branching examples. Here the data get split following aamod_tsdiffana into the two branches. note the ''<module>'' tags around the two ''<branch>'' structures
 
-Note the data get split following aamod_tsdiffana into the two branches. 
-
-The ''<analysisid_suffix>'' tags specify a suffix to be added to the analysis directory, to help organize the output.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -63,9 +60,9 @@ The ''<analysisid_suffix>'' tags specify a suffix to be added to the analysis di
 </aap>
 
 ```
+The ''<analysisid_suffix>'' tags specify a suffix to be added to the analysis directory, to help organize the output.
 
-== aap_tasklist_branching_example3.xml ==
-On [http://imaging.mrc-cbu.cam.ac.uk/svn/aa/versions/release-4.0-beta/aa_recipes_and_parametersets/aap_tasklist_branching_example3.xml SVN here.]
+=== Example 2 ===
 
 You may add as many nested branches as you wish. This example includes double branching. It is also possible to set parameters (anything in the aap structure, including the spm defaults) using an ''<extraparameters>'' field. Both of these are included in this example.
 ```xml
@@ -128,3 +125,5 @@ You may add as many nested branches as you wish. This example includes double br
     </tasklist>
 </aap>
 ```
+
+Several examples of branched tasklists are provided in the "examples" directory in the aa code repository.
