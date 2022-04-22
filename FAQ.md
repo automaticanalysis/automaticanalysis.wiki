@@ -4,6 +4,7 @@ This FAQ provides information on a collection of topics that may require some cl
 
 TABLE OF CONTENTS
 
+[How do I change a module parameter?](#how-do-I-change-a-module-parameter)<br>
 [What processing options are available for BIDS input?](#what-processing-options-are-available-for-bids-input)<br>
 [Can I export my data to BIDS in aa?](#can-I-export-my-data-to-bids-in-aa)<br>
 [Does aa offer nonparametric modeling?](#does-aa-offer-nonparametric-modeling)<br>
@@ -24,6 +25,25 @@ TABLE OF CONTENTS
 [What are some good aa programming and data practices?](#what-are-some-good-aa-programming-and-data-practices)<br>
 
 
+### How do I change a module parameter?
+
+Most modules have customizable parameters. Values for these parameters can be specified in the tasklist using an `extraparameters` tag. In the tutorial, a kernel width (FWHM) of 6 mm (isotropic) was specified for the module aamod_smooth:
+
+		<module><name>aamod_smooth</name>
+			<extraparameters>
+				<aap><tasklist><currenttask><settings>
+					<FWHM>6</FWHM>
+				</settings></currenttask></tasklist></aap>
+			</extraparameters>
+		</module>
+
+This overrides the module default FWHM value of 10 mm. 
+
+Alternatively, module parameters can be specified in the userscript using the aap `tasksettings` field. For example, the kernel width for smoothing could be specified as follows:
+
+		aap.tasksettings.aamod_smooth.FWHM = 6;
+
+Some parameters are cumbersome to change via XML, but the choice of whether to set a parameter in your userscript or tasklist is largely a matter of personal preference.
 
 
 ### What processing options are available for BIDS input?
