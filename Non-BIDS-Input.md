@@ -192,4 +192,4 @@ FYI: The DICOM data saved by some scanners may use directory naming that interfe
 
 ### Summary
 
-As you can see, reading DICOM or NifTi files in aa is rather complex. You may find it easier to convert your data to BIDS rather than coding direct input. There are a number BIDS conversion utilities available to do so.
+As you can see, reading DICOM or NifTi files in aa is rather complex. You may find it easier to convert your data to BIDS rather than coding direct input. There are a number of freely-available BIDS conversion utilities available to do so.
