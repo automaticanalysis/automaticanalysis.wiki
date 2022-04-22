@@ -45,6 +45,6 @@ Within the module, you may refer to the stream either by its qualified name (use
 |meanepi || mean epi || aamod_coreg_noss || aamod_realign
 |}
 
-Streams may contain be input and output by many modules. The "epi" data, for example is passed along through all of the modules in the preprocessing. It changes in form along the way - being motion corrected, for example, or normalised. The advantage of a common name for all of these different stages is that it makes it easy to reorder your modules - to execute a model on the unnormalised rather than normalised data, for example, just by putting aamod_firstlevel_module before aamod_norm_write.
+The same stream can be both input to and output from a module. For example, the "epi" stream is passed through many of the modules in the preprocessing. The underlying data changes along the way - being motion corrected, for example, or normalised. However the streamname remains 'epi' throughout. An advantage of using a common name across stages is that it makes it easy to reorder your modules - to execute a model on the unnormalised rather than normalised data, for example, just by putting aamod_firstlevel_module before aamod_norm_write.
 
-There are many other streams - see the ''inputstreams'' and ''outputstreams'' blocks in the module .xml files.
+There are many streams used in aa modulues - see the ''inputstreams'' and ''outputstreams'' blocks in the module .xml headers for examples.
