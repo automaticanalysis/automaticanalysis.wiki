@@ -15,5 +15,5 @@
 * [[Command-Reference|Reference - aap struct fields]]
 * [[Module-Reference|Reference - aa module list]]
 * [[Example-Scripts|Reference - example scripts]]
-* [[Supported-Third-Party-Software| Reference - supported third party packages]]
+* [[Supported-Third-Party-Software| Reference - supported third party tools]]
 
