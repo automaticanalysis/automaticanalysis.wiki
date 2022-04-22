@@ -3,7 +3,7 @@
 * [[Tutorial|Tutorial Introduction]]
 * [[FAQ|Frequently Asked Questions]]
 * [[Getting-Started|aa installation]]
-* [[Getting-Started|parameter file setup]]
+* [[Parameter-File-Setup|parameter file setup]]
 * [[Reference---Pipeline-Specification|pipeline specification]]
 * [[Modelling-and-Contrasts|modelling and contrasts]]
 * [[Stream-Reference|working with streams]]
