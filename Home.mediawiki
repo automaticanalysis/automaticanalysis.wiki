@@ -1,18 +1,14 @@
 = What is aa, and why use it? =
-Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab. It provides scriptable access to many popular imaging packages such as SPM, FSL, Freesurfer, and CONN, as well as a variety of thirdparty SPM toolboxes. The primary features include:
+Automatic analysis (aa) is a pipeline system for neuroimaging, written in Matlab. It provides scriptable access to many popular imaging packages such as SPM, FSL, FreeSurfer, and CONN, as well as a variety of third party SPM toolboxes. The primary features include:
 
-*'''Automatic'''. Virtually automatic analysis: full group-level statistics using a typical fMRI recipe with minimal coding
-*'''Flexible control'''. Users new to neuroimaging are directed to what is essential with other settings taking sensible defaults. More experienced users can easily change a range of settings, and advanced users can modify components of the system to change any behaviour.
-*'''Restartable'''. If AA stops for any reason, restarting it will make it begin at the stage where it left off.
-*'''Parallel processing'''. Where multiple machines are available, AA jobs can seamlessly be distributed across them.
-*'''Well behaved'''. Field maps and structurals are automatically detected. Structurals can be automatically copied to a chosen location.
-*'''Minimal overhead'''. To run an analysis, you only need one short script, and access to the aa library, which is typically installed in a central location at each site as a read-only directory structure. Individual settings can then be changed, new files added or files overridden. This means that the number of scripts for each new fMRI study is kept minimal, making it easier to track down what happened at a later date.
-*'''Easy to maintain''' The code components are stored in a github repository, such that changes and new components can be easily be released and updated.
-*'''Record keeping'''. Unlike SPM used from the GUI, the system records all parameters used, and allows easy recreation of a dataset from the raw data at a later date.
-*'''Modular, with simple interface'''. Matlab programmers can write new modules and incorporate them into the processing stream.
-*'''Support for EEG & MEG as well as FMRI'''. Exploit the power of SPM's unique source localisation and multiple comparisons correction.
-
-
+*'''Automatic'''. Automatic detection of functional, structural, and fieldmap data. Automatic data transfer between processing stages.
+*'''Flexible control'''. Essential analysis settings taking sensible defaults to assist the new user. Experienced users can change a range of settings. Advanced users can modify almost any processing behaviour or add new capabilities.
+*'''Restartable'''. If aa halts processing for any reason, it will continue at the stage where it left off when restarted.
+*'''Parallel processing'''. If multiple cores or a computing cluster is available, aa jobs can easily be distributed across them.
+*'''Analysis paper trail'''. Unlike a click-through analysis, aa records all parameters used, and allows easy recreation of a dataset from the raw data at a later date.
+*'''Multi-modal.''' Support for EEG & MEG as well as fMRI.
+*'''Modular'''. Matlab programmers can write new modules and incorporate them into the processing stream.
+*'''Open source.''' Code is maintained in a Github repository. Fixes and new features are easily added.
 
 = Organization of the Documentation =
 
