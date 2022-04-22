@@ -4,7 +4,6 @@ This FAQ provides information on a collection of topics that may require some cl
 
 TABLE OF CONTENTS
 
-[What are some common additions to the parameter file?](#what-are-some-common-additions-to-the-parameter-file)<br>
 [What processing options are available for BIDS input?](#what-processing-options-are-available-for-bids-input)<br>
 [How do I specify model events when not using BIDS input?](#how-do-I-specify-model-events-when-not-using-bids-input)<br>
 [Can I export my data to BIDS in aa?](#can-I-export-my-data-to-bids-in-aa)<br>
@@ -28,110 +27,6 @@ TABLE OF CONTENTS
 [What are some good aa programming and data practices?](#what-are-some-good-aa-programming-and-data-practices)<br>
 
 
-### What are some common additions to the parameter file?
-
-A minimum aa parameter file can be created using the create_default_parameterfile utility. However, additions to this file will eventually be required for general aa use. These will depend on the types of analyses you plan to implement, the data you intend to use, and even your programming style. As such, here we review the overall organization of the parameter file and identify settings that are commonly customized.
-
-An aa parameter file is formatted using standard XML syntax. It contains five main sections: 1) directory conventions, 2) options, 3) acquisition details, 4) GUI controls, and 5) timeouts. The overall organization is as follows:
-
-<?xml version="1.0" encoding="utf-8"?>
-<aap xmlns:xi="http://www.w3.org/2001/XInclude">
-    <xi:include href="/path/to/.../aap_parameters_defaults.xml" parse="xml"/>
-    <local>
-
-		<directory_conventions>
-			directory naming
-			third-party software setup	
-			Matlab toolbox setup
-		</directory_conventions>
-
-		<options>
-			NIFTI4D
-			autoidentify
-			multicore and cluster setup
-		</options>
-
-		<acq_details>
-			root directory for analysis
-			subject and session selection
-			numdummies
-		</acq_details>
-
-		<gui_controls>
-			text message colors
-		</gui_controls>
-
-		<timeouts>
-			scheduler settings
-		</timeouts>
-
-    </local>
-</aap>
-
-The xi:include specifies a base parameter file (usually a default parameter file included in the aa distribution) followed by a local block where customization appears. Generic entries are included here that characterize each section. Parameters in the directory conventions block generally relate to file system settings, the options block defines runtime settings, acquisition details include data-related settings, settings in the GUI controls block affect the appearance of text messages, and the timeouts block includes parameters that control scheduler behavior. You may customize entries in none, some, or all of these. It is common practice to change settings affecting all of your analyses in the parameter file but include any analysis-specific settings in the userscript. 
-
-Even though over 200 parameters are defined, you will generally only need to customize a handful. The most common are presented below.
-
-directory conventions
-
-Many entries in the directory_conventions block are used to set up thirdparty software. For example, consider the addition of FSL. There are four FSL-related parameters that can be customized:
-
-	<fsldir>/usr/local/fsl</fsldir>
-	<fslshell>bash</fslshell>
-	<fsloutputtype>NIFTI</fsloutputtype>
-	<fslsetup></fslsetup>
-
-These specify the FSL install directory, the shell that FSL will run in, the type of output files FSL should generate, and an FSL setup script. Specify the toplevel FSL install directory for fsldir, not the directory where the executable lives. That is, the shell command which fsl should return <fsldir>/bin/fsl. If this setting is incorrect, aa will throw an error the first time it attempts to use an FSL function or template file in your analysis. Note NIFTI is uppercase even though, officially, the acronym is not. The fslsetup parameter is a full pathname to a shell script that will run before aa executes any FSL command and implements additional FSL initialization. If none is required, the field is left empty as shown here. 
-
-FYI: XML tag descriptors ("desc=") and typedefs ("ui=") are omitted here for clarity. At minimum, you must include a typedef for a tag and it's good practice to also include a descriptor. For example, the fsldir entry shown above is properly entered as:
-
-	<fsldir desc='Path to FSL' ui='dir'>/usr/local/fsl</fsldir>
-
-You should retain these modifiers in the entries appearing in your custom parameter file. See any sample parameter file provided in the aa distribution (directory: aa_parametersets) for more examples.
-
-Matlab Toolboxes
-
-Setup for other third-party software is similar to the FSL example shown above. However, Matlab toolboxes use a different specification based on a Matlab class interface. After downloading the toolbox you wish to use, add a toolbox entry to the parameter file that includes the name and location of the toolbox. Here is an example for the BrainWavelet toolbox:
-
-	<toolbox ui='custom'>
-		<name ui='text'>bwt</name>
-		<dir ui='dir'>/path/to/BrainWavelet/toplevel/directory</dir>
-	</toolbox>
-
-Here, name is the name of the class interface name for the toolbox and dir is the location of the downloaded toolbox code. A collection of class interfaces is provided in aa_tools/toolboxes. These have the format xxxClass.m, where xxx is a three letter designation chosen for the toolbox (bwt, in this example). Currently about a dozen toolbox classes are defined. If a toolbox of interest is not listed, you will need to create a class interface for it (or request one from the aa dev team).
-
-Another category of entries in the directory convention block are parameters used for file organization. The data and results directories are specified using the rawdata and analysisid parameters. These are often set in the userscript. The results directories can also be tagged using the analysisid_suffix parameter. This adds the specified suffix to the name of the results directory which is sometimes done in a branched analysis to more easily identify results from a given branch. There are a number of parameters of the form *dirname and subject_directory*; these appear to be older options that have been largely superseded by BIDS input. The protocol_* entries define scanner protocols used in the automatic identification of DICOM files. 
-
-Other settings you may need to customize in the directory settings section include linux_shell which defines the shell aa should use when running Unix commands (options: csh, tsch, bash, or zsh), reportname which defines the name of the aa report file (default: report.html) and T1template which identifies the location of the SPM T1 template (modules that require this information will also look in a default location if the template cannot be located from this setting). A number of parameters (e.g., poolprofile, qsub, condorwrapper) are related to multicore and cluster processing.
-
-Entries in this section you probably will never need to change include parallel_dependencies (used by the scheduler) and remote file system setup if you are not using a remote file system. The remaining entries in the directory conventions block include a number of parameters defined for a specific analysis, project, or installation. These may be removed in a future aa release.
-
-options
-
-Many options block parameters relate to data formatting or file system setup. The NIFTI4D parameter indicates all NifTi files should be written as a single 4D file. The alternative is a collection of 3D files, each containing a single brain volume. The  autoidentify* settings are used for automatic type identification when processing DICOM input. The two choose_* parameters specify which T1 and/or T2 images to use if more than one is present. If the hardlinks parameter is set, aa will use hard links instead of copying files between module directories (i.e., when making the output from one module available as the input to another). This will result in substantial disk savings, but hard links are not available on some systems. 
-
-Another group of options parameters controls the setup of multicore and cluster programming. If the Matlab Parallel Computing Toolbox is installed on your machine, it is straightforward to set up aa to use the PCT.  Setting up aa on a computing cluster is more involved. See your site administrator for assistance.  
-
-If you wish to receive an email when an analysis finishes (or doesn't finish), you can enter an email address in the email parameter. The verbose parameter controls the amount of information aa writes to the Matlab command window during an analysis.
-
-Finally, there are parameters in the options block you will probably never need to change. This includes the aaworker* parameters which control scheduler behavior, parameters defining required version numbers, and settings related to specialized applications such as searchlight and realtime analysis. 
-	
-acquisition details
-
-Several settings in the acq_details section typically appear in the userscript. This includes the root directory for results and also fields in the subjects and sessions subsections which are usually set by aas_processBIDS (if using BIDS data) or another aa data utility.
-
-Other settings here allow you to modify the processing of functional data. A nonzero numdummies specifies the number of initial volumes to be discarded when an epi file is read.  Similarly, topscannernumber specifies the maximum number of volumes that will be read. If specifying numdummies , you may also need to set the boolean correctEVfordummies so that aa will adjust specified event onset times in the model.
-
-Two settings allow you to modify the session definition. The boolean combinemultiple will combine multiple "visits" into multiple sessions of a single visit (so aa will combine all data into a single design matrix with multiple sessions rather than creating multiple models each containing one session). 
-
-Finally, the selected_sessions parameter allows you to include only a subset of sessions in the model. The data is entered as an integer array (e.g., [2 4 6]) and will select the sessions in the order added (if using aas_processBIDS, sessions are ordered alphabetically by name).
-
-GUI controls
-timeouts
-
-Customization is usually not required for parameters in the gui_controls or timeouts sections. 
-
-More information on parameter file settings can be found at in the aa reference (see sidebar).
 
 
 ### What processing options are available for BIDS input?
