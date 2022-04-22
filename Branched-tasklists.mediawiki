@@ -1,8 +1,5 @@
 Automatic Analysis offers branched tasklists, wherein the analysis pipeline splits at some point into two or more parts. This makes it easy to explore alternative processing without having to write separate scripts. For example, you could evaluate whether doing motion correction or slice timing first is best. Or, you could compare two first level models. Or you could branch twice, and do these two things together.
 
-
-where the ''<selected_sessions>'' tag may be either names of one or more sessions separated by [space] or a list of sessions numbers.
-
 === Example 1 ===
 Here is the first of two branching examples. Here the data get split following aamod_tsdiffana into the two branches. note the ''<module>'' tags around the two ''<branch>'' structures
 
