@@ -2,7 +2,7 @@ Contents
 * [[Home|Home]]
 * [[Tutorial|Tutorial Introduction]]
 * [[FAQ|Frequently Asked Questions]]
-* [[Getting-Started|aa installation]]
+* [[Getting-Started|aa Installation]]
 * [[Parameter-File-Setup|Parameter file setup]]
 * [[Reference---Pipeline-Specification|Pipeline specification]]
 * [[Modelling-and-Contrasts|Statistical modelling]]
