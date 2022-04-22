@@ -11,7 +11,7 @@ TABLE OF CONTENTS
 [How do I define a secondlevel model?](#how-do-i-define-a-secondlevel-model)<br>
 [Does aa offer nonparametric modeling?](#does-aa-offer-nonparametric-modeling)<br>
 [What is a stream?](#what-is-a-stream)<br>
-[How do I rename a stream?](#how-do-i-rename-a-stream)<br>
+[How (and why) do I rename a stream?](#how-do-i-rename-a-stream)<br>
 [Where can I find a list of parameters that can be customized for a given module?](#where-can-i-find-a-list-of-parameters-that-can-be-customized-for-a-given-module)<br>
 [How do I refer to a module when more than one instance of the module appears in the tasklist?](#how-do-i-refer-to-a-module-when-more-than-one-instance-of-the-module-appears-in-the-tasklist)<br>
 [How does aa know which modules in a tasklist have finished processing?](#how-does-aa-know-which-modules-in-a-tasklist-have-finished-processing)<br> 
