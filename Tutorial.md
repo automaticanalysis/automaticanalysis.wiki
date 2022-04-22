@@ -99,8 +99,8 @@ Standard XML syntax rules apply. Any opening tag must be matched by a correspond
 
 Here is the tasklist we will use for the tutorial analysis (SPM_CH30.xml): 
 
-<?xml version="1.0" encoding="utf-8"?>
-<aap>
+    <?xml version="1.0" encoding="utf-8"?>
+    <aap>
     <tasklist>
         
         <initialisation>	
@@ -139,8 +139,9 @@ Here is the tasklist we will use for the tutorial analysis (SPM_CH30.xml):
         <module><name>aamod_firstlevel_threshold</name></module>
             
         </main>
+
     </tasklist>
-</aap>
+    </aap>
 
 
 The pipeline is divided into initialization and main sections, the latter containing data input, preprocessing, and modeling modules.
