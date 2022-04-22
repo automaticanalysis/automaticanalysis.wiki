@@ -1,6 +1,6 @@
 Processing of diffusion data was first included in aa as of Oct 2013. An example userscript and tasklist are provided in the /examples/cbu directory as **diffusion.m** and **diffusion.xml**. For examples of using the FSL function _topup_ see **diffusion_with_topup.m** and **diffusion_with_topup.xml**
 
-### Typical tasklist for diffusion
+### Modules used in diffusion pipelines
 * **aamod_get_dicom_diffusion**: Gets a list of all of the DICOM files that correspond to the diffusion series (typically, as identified by aamod_autoidentifyseries_timtrio)
 * **aamod_convert_diffusion**: Convert diffusion images from DICOM to NIFTI
 * **aamod_3dto4d_diffusion**: Convert diffusion images from 3D to 4D. The XML file is 'aamod_3dto4d_diffusion.xml' which refers to the matlab file (using mfile_alias) 'aamod_3dto4d.m'
