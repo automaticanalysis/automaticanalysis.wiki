@@ -26,7 +26,7 @@ where remoteAAlocations is a struct array with the following fields:
 
 remoteAAlocations is struct array, because we can specify multiple remote locations.  Priority is given to earlier array elements, so if a data stream is found at multiple remote locations, we take that stream from the location that occurs first in the array.
 
-Call aas_connectAApipelines(...) in your userscript after you have added your subjects and sessions. An example is provided below.
+Call `aas_connectAApipelines(...)` in your userscript after you have added your subjects and sessions. An example is provided below.
 
 ## Example
 
