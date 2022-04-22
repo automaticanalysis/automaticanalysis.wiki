@@ -1,6 +1,6 @@
 ## Pipeline Specification
 
-Regardless of the analysis type (task-based, resting state, VBM) or imaging modality (fMRI, eeg, meg), specification of an analysis pipeline in aa requires two files: a **tasklist** and a **userscript**. The tasklist is an XML specification of the processing steps to apply, and the userscript provides parameter customization and execution control.
+Regardless of the type of analysis (task-based, resting state, VBM, diffusion, etc.) or imaging modality (fMRI, EEG, MEG, etc.), specification of an analysis pipeline in aa requires two files: a **tasklist** and a **userscript**. The tasklist is an XML specification of the processing steps to apply, and the userscript provides parameter customization and execution control.
 
 This reference page demonstrates a minimal sample pipeline specification. See the documentation tutorial and the example directory in the code repository for more complete examples.
 
