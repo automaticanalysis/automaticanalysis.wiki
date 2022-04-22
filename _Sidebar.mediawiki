@@ -5,7 +5,7 @@
 * [[Getting-Started|aa installation]]
 * [[Parameter-File-Setup|Parameter file setup]]
 * [[Reference---Pipeline-Specification|Pipeline specification]]
-* [[Modelling-and-Contrasts|Modelling]]
+* [[Modelling-and-Contrasts|Statistical modelling]]
 * [[Stream-Reference|Working with streams]]
 * [[Non-BIDS-Input|DICOM and NifTi input]]
 * [[Branched-Tasklists|Branched tasklists]]
