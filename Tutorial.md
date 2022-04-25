@@ -75,7 +75,7 @@ This is the directory where spm is installed (e.g., /Applications/spm12). Naviga
 
 Matlab should display a dialog box confirming that a file called aap_parameters_user.xml was created in $HOME/.aa (where $HOME is your home directory). No further parameter file set up is required for the tutorial analysis.
 
-FYI: As your use of aa expands, you may need to set additional entries in the parameter file. See FAQ: Additional Notes on Parameter File Customization for more information.
+FYI: As your use of aa expands, you may need to set additional entries in the parameter file. See the reference section: _Parameter File Setup_ for more information.
 
 We now turn to writing the analysis script.
 
@@ -385,7 +385,7 @@ Once directory information and other options are set, we select subjects and ses
 
 	aap = aas_processBIDS(aap);
 
-This use of aas_processBIDS will add all tasks, subjects, and sessions which appear in the data. You may select a subset of these by passing additional parameters (this is not necessary in the tutorial analysis, as the data contains only one subject, one session, and one task). For more information, see FAQ: What BIDS input options are available?
+This use of aas_processBIDS will add all tasks, subjects, and sessions which appear in the data. You may select a subset of these by passing additional parameters (this is not necessary in the tutorial analysis, as the data contains only one subject, one session, and one task). For more information, see _FAQ: What processing options are available for BIDS input?_
 
 FYI: The aa BIDS implementation is a work in progress (in particular, the processing of field maps is rather incomplete). Also, public BIDS datasets are notorious for including content that violates the BIDS standard. If possible, you should run a BIDS validator on any dataset before using a given dataset and carefully review any warnings or errors.
 
@@ -407,9 +407,9 @@ The module used to process first level model contrasts in aa is aamod_firstlevel
 
 The next parameter is the contrast vector. There is one event defined in the model ('listening' -- see the file sub01_task-auditory_events.tsv in the data), which we test using the simple omnibus contrast [1]. We pass a single digit 1, which Matlab will recognize as shorthand for the vector [1] (we could pass [1], but Matlab would warn the vector syntax is unnecessary). We then provide a name for the contrast ('L_G_R' meaning "listening greater than rest") and indicate the contrast is a t-contrast by passing 'T' as the contrast type flag.
 
-FYI: We used 'L_G_R' rather than (the more obvious) 'L>G' because special characters (here, '>') should be avoided in identifiers. See FAQ: What are some general good programming practices for using aa?
+FYI: We used 'L_G_R' rather than (the more obvious) 'L>G' because special characters (here, '>') should be avoided in identifiers. _See FAQ: What are some good aa programming and data practices?_
 
-FYI: Contrast definition is one of the more error-prone operations in a userscript. As such, aas_addcontrast implements sophisticated parameter parsing that can simplify contrast definition. See FAQ: How do I define more complex model contrasts? for an expanded discussion.
+FYI: Contrast definition is one of the more error-prone operations in a userscript. As such, aas_addcontrast implements sophisticated parameter parsing that can simplify contrast definition. See the wiki reference page _Statistical Modeling _for an expanded discussion.
 
 _Run and report_
 
@@ -420,7 +420,7 @@ Once the data and analysis options are specified, the analysis is run by calling
 
 As shown here, processing is followed by report generation (described in the next section).
 
-The analysis begins with an evaluation of data dependencies, ensuring that all inputs required by the modules appearing in the tasklist are defined (see FAQ: What is a stream? for more information). As the analysis proceeds, aa populates the results directory with output created by the modules appearing in the tasklist. Additionally, informational messages are written to the command window, including elapsed time and a summary of any output files created. Some modules will open figure windows that display analysis results or various diagnostic graphics. These windows will be automatically closed after the graphics are saved (most will be included in the report).
+The analysis begins with an evaluation of data dependencies, ensuring that all inputs required by the modules appearing in the tasklist are defined (see _FAQ: What is a stream?_ for more information). As the analysis proceeds, aa populates the results directory with output created by the modules appearing in the tasklist. Additionally, informational messages are written to the command window, including elapsed time and a summary of any output files created. Some modules will open figure windows that display analysis results or various diagnostic graphics. These windows will be automatically closed after the graphics are saved (most will be included in the report).
 
 FYI: Interposed with updates on the analysis progress are occasional aa warning messages. These are useful when implementing more complex pipelines but can be confusing to new users. Warnings you might encounter when running the tutorial analysis include: 1) Renaming output epi of aamod_firstlevel_model_00001 to . followed by a message about breaking dependencies, 2) a message spmClass's folders (and subfolders) will be removed from the MATLAB path, and 3) a warning Setting <PVE> is not specified! when aamod_norm_write_epi runs. These can be ignored. Additionally, some warnings are generated by SPM or Matlab and can be considered purely informational. For example, you may see a message JavaFrame property will be obsoleted in a future release, or utc_time is not found, or that an image was resized to fit the screen. These have no effect on the analysis. 
  
@@ -444,9 +444,9 @@ If either of these errors are encountered, check the variable names in the users
 
 FYI: A typo in RESULTS_DIR should not cause an error, although the results directory name will reflect the actual name entered.
 
-FYI: Crashes can be caused by poor programming practices such as including spaces or special characters in contrast names. See FAQ: What are some good programming practices when using aa? for more information.
+FYI: Crashes can be caused by poor programming practices such as including spaces or special characters in contrast names. See _FAQ: What are some good aa programming and data practices?_
 
-FYI: For more information on how aa tracks analysis progress, see FAQ: How do I restart a partially completed analysis?
+FYI: For more information on how aa tracks analysis progress, see _FAQ: How does aa know which modules in a tasklist have finished processing?_
 
 
 ### Analysis Results
@@ -533,7 +533,7 @@ aamod_firstlevel_threshold_00001/stats
 
 SPM users may recognize these filenames. The organization follows (roughly) use of the Specify 1st-level, Estimate, and Results buttons in the SPM interface.
 
-FYI: The tutorial does not include a second-level model (because the data contains only one subject). For an overview of second-level modeling, see FAQ: How do I specify a second-level model?
+FYI: The tutorial does not include a second-level model (because the data contains only one subject). For an overview of second-level modeling, see the wiki reference section _Statistical Modelling._
 
 
 ### The aa Report
@@ -594,6 +594,6 @@ As you begin to use aa in your own work, you will eventually encounter runtime e
 
 FYI: Modules often change the Matlab working directory during processing. If a runtime error occurs, the module may have not reset it. This can create unexpected behavior when attempting to restart the analysis (you may receive an Unable to access current folder error). Your first instinct after a runtime error should be to check the current working directory and reset it if necessary. (You might even add cd('/path/where/userscript/lives') as the first line in your userscript.)
 
-Facility with aa will only come with experience. Two areas particularly prone to programming mistakes are data input, and model specification. These topics are covered in the FAQ and general aa documentation in more detail. As always, you should follow Good Programming and Data Practices, listed at the end of the FAQ.
+Facility with aa will only come with experience. Two areas particularly prone to programming mistakes are data input, and model specification. These topics are covered in the FAQ and general aa documentation in more detail. As always, you should follow good programming and data practices, listed at the end of the FAQ.
 
 If you have questions, or if you find bugs or have suggestions for new functionality, feel free to open an Issue on the aa GitHub site. 
