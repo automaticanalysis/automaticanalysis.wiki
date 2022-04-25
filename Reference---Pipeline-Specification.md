@@ -39,6 +39,7 @@ TASKLIST
         <module><name>aamod_coreg_extended</name></module>
         <module><name>aamod_segment8_multichan</name></module>
         <module><name>aamod_norm_write_epi</name></module>   
+        <module><name>aamod_smooth</name></module>   
     
         </main>
 
@@ -53,7 +54,7 @@ USERSCRIPT
 	aap.directory_conventions.root = '/path/to/bigdisk';
 	aap.directory_conventions.analysisid = 'basic';
 	aap.directory_conventions.rawdatadir = '/path/to/toplevel/BIDS';
-	aap = aas_processBIDS();
+	aap = aas_processBIDS(aap);
 	aa_doprocessing(aap);
 
 
@@ -63,6 +64,6 @@ The userscript begins by initializing the aa (version 5) engine by calling `aa_v
 
 You run the analysis by executing the userscript from within Matlab.
 
-Although this example is somewhat atypical -- you generally specify more analysis options as well as a statistical model -- it is a proper and complete specification of a fMRI preprocessing pipeline in aa.  
+Although the example shown here is somewhat artificial -- you will typically customize module options and define a statistical model in your analysis -- it is a proper and complete specification of a fMRI preprocessing pipeline in aa.  
 
-
+See links in the sidebar for a list of example scripts included in the code distribution, as well as a tutorial introduction to implementing a complete fMRI pipeline in aa.
