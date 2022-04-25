@@ -6,9 +6,9 @@ To analyse fMRI data, a multiple regression model is typically set up for each s
 
 First-level modeling requires the following modules appear in your tasklist:
 
-            <module><name>aamod_firstlevel_model</name></module>
-            <module><name>aamod_firstlevel_contrasts</name></module>
-            <module><name>aamod_firstlevel_threshold</name></module>
+    <module><name>aamod_firstlevel_model</name></module>
+    <module><name>aamod_firstlevel_contrasts</name></module>
+    <module><name>aamod_firstlevel_threshold</name></module>
 
 These implement modeling, contrast evaluation, and finally generate thresholded parametric maps for each defined contrast. However, definition of model evens and contrasts are typically implemented in the userscript.
 
@@ -147,17 +147,17 @@ We conclude with a few quirks to note when defining contrasts in aa. In no parti
 
 For second-level modeling, include the following modules in your tasklist:
 
-            <module><name>aamod_secondlevel_model</name></module>
-            <module><name>aamod_secondlevel_contrasts</name></module>
-            <module><name>aamod_secondlevel_model</name></module>
+    <module><name>aamod_secondlevel_model</name></module>
+    <module><name>aamod_secondlevel_contrasts</name></module>
+    <module><name>aamod_secondlevel_model</name></module>
 
 These must come after the modules defining the first level modeling.
 
 In a second-level model, aa automatically generates a "T > 0" activation map, a "T < 0" deactivation map, and an F map ("T <> 0") for each contrast defined at the first level. Images of the three maps are saved at the top level of aamod_secondlevel_threshold_XXXXX as:
 
-	diagnostic_CNAME_Group_Mean_Activation_VIEW.jpg
-	diagnostic_CNAME_Group_Mean_Deactivation_VIEW.jpg
-	diagnostic_CNAME_Group_Mean_VIEW.jpg
+    diagnostic_CNAME_Group_Mean_Activation_VIEW.jpg
+    diagnostic_CNAME_Group_Mean_Deactivation_VIEW.jpg
+    diagnostic_CNAME_Group_Mean_VIEW.jpg
 
 where CNAME is the contrast name and VIEW is overlay_0, overlay_1, or overlay_2 for collections of axial, sagittal, coronal, or axial sections, and render for the standard SPM six-view surface render. The map data are written to the named contrast directory under group_stats. The thresholded maps are saved as thrF_0001.nii, thrT_0002.nii, and thrT_0003.nii. The corresponding unthresholded maps (copied or linked from aamod_secondlevel_contrast) are spmF_0001.nii, spmT_0002.nii, and spmT_0003.nii.
 
