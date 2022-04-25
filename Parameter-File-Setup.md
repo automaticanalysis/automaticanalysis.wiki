@@ -6,8 +6,8 @@ A minimum  parameter file can be created using the `create_default_parameterfile
 
 An aa parameter file is formatted using standard XML syntax. It contains five main sections: 1) directory conventions, 2) options, 3) acquisition details, 4) GUI controls, and 5) timeouts. The overall organization is as follows:
 
-<?xml version="1.0" encoding="utf-8"?>
-<aap xmlns:xi="http://www.w3.org/2001/XInclude">
+    <?xml version="1.0" encoding="utf-8"?>
+    <aap xmlns:xi="http://www.w3.org/2001/XInclude">
     <xi:include href="/path/to/.../aap_parameters_defaults.xml" parse="xml"/>
     <local>
 
@@ -38,7 +38,7 @@ An aa parameter file is formatted using standard XML syntax. It contains five ma
 		</timeouts>
 
     </local>
-</aap>
+    </aap>
 
 The xi:include specifies a base parameter file (usually a default parameter file included in the aa distribution) followed by a local block where customization appears. Generic entries are included here that characterize each section. Parameters in the directory conventions block generally relate to file system settings, the options block defines runtime settings, acquisition details include data-related settings, settings in the GUI controls block affect the appearance of text messages, and the timeouts block includes parameters that control scheduler behavior. You may customize entries in none, some, or all of these. It is common practice to change settings affecting all of your analyses in the parameter file but include any analysis-specific settings in the userscript. 
 
