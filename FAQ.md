@@ -283,7 +283,7 @@ After initial processing (not shown), two pipeline variations are introduced bas
 
 It is standard practice to include an analysisid_suffix tag in each branch. This will organize the output of the branches into separate named directories in the results directory. Note the usual rules for module numbering still apply -- this usually results in one results directory containing even-numbered modules and the other containing odd-numbered modules.
 
-More information on branched tasklists can be found in the aa documentation.
+More information on branched tasklists can be found in the reference pages.
 
 
 ### What is aa garbage collection?
