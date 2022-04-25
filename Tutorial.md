@@ -158,13 +158,13 @@ The analysis continues with the standard preprocessing operations of realignment
 
 Most modules have customizable parameters. The default values for these parameters can be specified in the tasklist using an extraparameters tag. In the tutorial, a kernel width (FWHM) of 6 mm (isotropic) is specified for smoothing. This is specified in the tasklist as an option for the module aamod_smooth:
 
-		<module><name>aamod_smooth</name>
-			<extraparameters>
-				<aap><tasklist><currenttask><settings>
-					<FWHM>6</FWHM>
-				</settings></currenttask></tasklist></aap>
-			</extraparameters>
-		</module>
+	<module><name>aamod_smooth</name>
+		<extraparameters>
+			<aap><tasklist><currenttask><settings>
+				<FWHM>6</FWHM>
+			</settings></currenttask></tasklist></aap>
+		</extraparameters>
+	</module>
 
 This overrides the module default FWHM setting of 10 mm. Note the tag "extraparameters" used here is rather misleading; we are not specifying an "extra" parameter for the module but rather overriding a default value.
 
@@ -395,15 +395,13 @@ Model definition in aa requires events and contrasts. In general, you need to sp
 
 Contrasts are defined in aa using the utility function aas_addcontrast. The general syntax is as follows:
 
-	aap = aas_addcontrast(aap, module, subjectID, sessionID, ...
-									contrast_def, contrastID, T_or_F_flag);
+	aap = aas_addcontrast(aap, module, subjectID, sessionID, contrast_def, contrastID, T_or_F_flag);
 
 The function takes the aap struct, the name of the tasklist module for which the contrast is being defined, the subject and session identifiers, the contrast definition, an identifier for the contrast, and finally a flag indicating whether this is a t-contrast or an F-contrast.  The function returns a modified aap struct to which the contrast definition has been added. The function is called once for each contrast you want to define.
 
 The tutorial uses a single omnibus contrast, defined as follows:
 
-	aap = aas_addcontrast(aap, 'aamod_firstlevel_contrasts','*', ...
-											'sameforallsessions', 1,'L_G_R','T');
+	aap = aas_addcontrast(aap, 'aamod_firstlevel_contrasts','*', 'sameforallsessions', 1,'L_G_R','T');
 
 The module used to process first level model contrasts in aa is aamod_firstlevel_contrasts, so this is passed as the second parameter. A wildcard (*) is entered for the subject ID, indicating this contrast definition should be applied to all subjects in the data (this is generally useful, albeit less-so here because there is only one subject in the tutorial dataset). The session selector indicates this contrast definition should be applied to all sessions in the data (there is only one session in the tutorial dataset). 
 
@@ -546,10 +544,10 @@ It is cumbersome to examine analysis results by surfing the module directories. 
 
 Reporting creates multiple files at the top level of the analysis results directory:
 
-	report.html				-- main page
-	report_moco.html		-- motion correction only
+	report.html		-- main page
+	report_moco.html	-- motion correction only
 	report_reg.html		-- coregistration only
-	report_scon.html		-- contrast results only
+	report_scon.html	-- contrast results only
 	report_subjects.html	-- subject level results only
 
 By default, aa_report automatically opens the Matlab HTML browser to view the report. This does not necessarily provide the best viewing experience. You may want to close this window and open report.html using a web browser such as Chrome or Safari.
