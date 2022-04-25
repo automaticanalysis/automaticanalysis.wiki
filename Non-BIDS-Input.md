@@ -15,9 +15,9 @@ FYI: The function name is somewhat confusing because it can be called multiple t
 Per the usual aa convention, the first parameter passed is the aap structure (which is then modified and returned). The subjectID is a label you will use to refer to the subject elsewhere in the userscript (e.g., aas_addevent and aas_addcontrast). Additionally, aa uses these to refer to the subject in results files and figure labels. Any label may be used, but short alphanumeric strings are recommended (see FAQ: What are some Good aa Data and Programming Practices?). Next, the top level directory name for the subject's data is passed as directory_name. (This might be the same as the subjectID, depending on how you named your data directories). That is, if the subject data is organized as follows:
 
     sub01
-	T1.nii
-	functional01.nii
-	functional02.nii ...
+        T1.nii
+        functional01.nii
+        functional02.nii ...
 
 Then you would pass a full path for the directory sub01 as the directory_name for subject 01:
 
@@ -26,9 +26,9 @@ Then you would pass a full path for the directory sub01 as the directory_name fo
 However, aa will accommodate any directory naming scheme. For example:
 
     SEPT012020_123_456
-	T1.nii
-	functional01.nii
-	functional02.nii ...
+        T1.nii
+        functional01.nii
+        functional02.nii ...
 
     aap = aas_addsubject(aap,'sub01','SEPT012020_123_456' ...
 
