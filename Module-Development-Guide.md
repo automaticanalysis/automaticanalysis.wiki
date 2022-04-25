@@ -38,22 +38,23 @@ The module mfile is a standard Matlab function with features customized for aa. 
 
 	switch task
 		case ‘domain’
-			< case ‘domain’ code goes here >
+		   < case ‘domain’ code goes here >
 		case ‘whentorun’
-			< case ‘whentorun’ code goes here >
+		   < case ‘whentorun’ code goes here >
 		case ‘description’
-			< case ‘description’ code goes here >
+		   < case ‘description’ code goes here >
 		case ‘summary’
-			< case ‘summary’ code goes here >
+		   < case ‘summary’ code goes here >
 		case ‘report’
-			< case ‘report’ code goes here >
+		   < case ‘report’ code goes here >
 		case ‘doit’
-			< case ‘doit’ code goes here >
+		   < case ‘doit’ code goes here >
 		case ‘checkrequirements’
-			< case ‘checkrequirements’ code goes here >
+		   < case ‘checkrequirements’ code goes here >
 		otherwise
-			< error code goes here >
+		   < error code goes here >
 	end
+
     end
 
 By convention, the module name should begin with the prefix `aamod_` (the file name must be the same as the function name). The function must take four input parameters: the aap structure, the current task, the current subject index, and the current session index. Depending on your module domain, some of these variables may be undefined when your function is called.
