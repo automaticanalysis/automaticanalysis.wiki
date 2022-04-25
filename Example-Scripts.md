@@ -35,5 +35,5 @@ These scripts were developed at the MRC Cognition and Brain Sciences unit at Cam
 	fmri_multi.m/xml		- processing of a longitudinal dataset
 	freesurfer.m/xml		- an aa implementation of Freesurfer's "recon all"
 	meg.m/xml			- a basic MEG pipeline
-	structural.m/xml		- structural processing used in fmir_connect
+	structural.m/xml		- structural processing used in fmri_connect
 
