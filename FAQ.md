@@ -164,6 +164,8 @@ The appropriate choice depends on the analysis of interest.
 
 FYI: Some modules that implement a placeholder stream use a standard default name such as epi or structural. This allows the module to be used as-is if the placeholder happens to be the stream you want to process while retaining the option to reassign the stream if it is not.
 
+More information on working with streams can be found in the sidebar links.
+
 
 ### Where can I find a list of parameters that can be customized for a given module?
 
@@ -255,6 +257,8 @@ FYI: The aa scheduler works differently depending on the wheretoprocess option. 
 
 Yes. Automatic Analysis provides options for submitting jobs to a computing cluster using several popular job schedulers including qsub, torque, and slurm. Use of a computing cluster offers a substantial speedup, but there is a nontrivial setup effort required. If you would like to explore this option, you will probably need to work with the system administrator of your local cluster. See the aa GitHub site for more information.
 
+More information on running aa on a computing cluster can be found in the sidebar links.
+
 ### What is a provenance map?
 
 Automatic Analysis creates a graphical summary of the tasklist data flow called a provenance map. This consists of a schematic of the modules in the tasklist connected by labeled paths indicating input and output streams. The provenance map is generally helpful in verifying the correctness of a pipeline, although a complex tasklist may create a layout that is somewhat difficult to read. 
@@ -283,7 +287,7 @@ After initial processing (not shown), two pipeline variations are introduced bas
 
 It is standard practice to include an analysisid_suffix tag in each branch. This will organize the output of the branches into separate named directories in the results directory. Note the usual rules for module numbering still apply -- this usually results in one results directory containing even-numbered modules and the other containing odd-numbered modules.
 
-More information on branched tasklists can be found in the reference pages.
+More information on branched tasklists can be found in the sidebar links
 
 
 ### What is aa garbage collection?
