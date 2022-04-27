@@ -1,6 +1,6 @@
 ## Automatic Analysis : Frequently Asked Questions
 
-This FAQ provides information on a collection of topics that may require some clarification. Many of the questions here are covered in more detail in the aa manual found in elsewhere on the site. Even if you only need part of this information, it's helpful to skim the entire document to get a feel for the kinds of issues that arise when working with aa and the features that are available to address them. The more lengthy entries appear first.
+This FAQ provides information on a collection of topics that may require some clarification. Many of the questions here are covered in more detail in the sidebar links. Even if you only need part of this information, it's helpful to skim the entire document to get a feel for the kinds of issues that arise when working with aa and the features that are available to address them. The more lengthy entries appear first.
 
 TABLE OF CONTENTS
 
