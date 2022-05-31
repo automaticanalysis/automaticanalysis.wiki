@@ -691,6 +691,11 @@ Matlab mfile
 	% describe the output stream
 		
 	aap = aas_desc_outputs(aap, subjectIndex, 'voxel_histogram', outfile);
+
+    case 'checkrequirements'
+
+        if ~aas_cache_get(aap,'spm'), aas_log(aap,true,'SPM is not found'); end
+
 		   
     end
 
