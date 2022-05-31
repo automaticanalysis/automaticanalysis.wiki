@@ -698,6 +698,7 @@ Matlab mfile
 
 		   
     end
+    end
 
 **Appendix B: Miscellaneous Useful aa Code Tricks**
 
