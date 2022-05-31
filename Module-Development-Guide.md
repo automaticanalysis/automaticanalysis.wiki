@@ -360,9 +360,9 @@ The aa report is a standard html file. There are two functions for adding conten
 		aap = aas_report_add(aap, <section label>, html_string);
 
 
-	    aap = aas_report_addimage(aap, <subject index>, fullpathtoimage);
+	        aap = aas_report_addimage(aap, <subject index>, fullpathtoimage);
 	or
-	    aap = aas_report_addimage(aap, <section label>, fullpathtoimage);
+	        aap = aas_report_addimage(aap, <section label>, fullpathtoimage);
 
 
 The second parameter designates the section of the report to which the content should be added. This can be either the subject index (an integer) or a section label (a string). Section labels currently recognized are _moca_ (motion correction), _reg_ (registration), and _Cxx_ (a contrast number). If an empty field [ ] is passed, the contents are added to the main body of the report. 
@@ -643,13 +643,7 @@ Matlab mfile
     resp='';
 
     switch task
-	
-    case 'domain'
-        resp='subject';
-		
-    case 'description'
-        resp='aamod_TESTMODULE: basic module for testing';
-		
+			
     case 'report'
 	   		
 	% add the voxel histogram we created in 'doit' to the report
