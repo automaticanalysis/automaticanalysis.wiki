@@ -695,10 +695,10 @@ Matlab mfile
     case 'checkrequirements'
 
     if ~aas_cache_get(aap,'spm'), aas_log(aap,true,'SPM is not found'); end
+	   
+    end % switch
 
-		   
-    end
-    end
+    end % function
 
 **Appendix B: Miscellaneous Useful aa Code Tricks**
 
