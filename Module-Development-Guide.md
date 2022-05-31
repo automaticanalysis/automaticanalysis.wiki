@@ -55,7 +55,7 @@ A subject domain module will be passed a valid subject index when invoked. This 
 
 The module should return the aap structure and a response string (resp). However, many aa modules in the current distribution just return an empty string.
 
-The module is organized around a switch construct. A complete and proper aa module implements seven cases:
+The module is organized around a switch construct. A complete and proper aa module implements the following cases:
 
 	`report`
 		implements functionality (if any) specific to report generation.
@@ -66,6 +66,7 @@ The module is organized around a switch construct. A complete and proper aa modu
 	`checkrequirements`
 		code that is run at the beginning of an analysis to check requirements
 
+You may find older modules that include cases such as 'domain', 'whentorun', 'description', or 'summary'. These have been depreciated and should not appear in new module development.
 
 _The `doit` Case_
 
