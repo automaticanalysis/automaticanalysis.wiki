@@ -694,7 +694,7 @@ Matlab mfile
 
     case 'checkrequirements'
 
-        if ~aas_cache_get(aap,'spm'), aas_log(aap,true,'SPM is not found'); end
+  if ~aas_cache_get(aap,'spm'), aas_log(aap,true,'SPM is not found'); end
 
 		   
     end
