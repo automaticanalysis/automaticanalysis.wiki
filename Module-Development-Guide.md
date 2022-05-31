@@ -37,14 +37,6 @@ The module mfile is a standard Matlab function with features customized for aa. 
     function [aap, resp] = aamod_mymodule(aap, task, subject_index, session_index)
 
 	switch task
-		case ‘domain’
-		   < case ‘domain’ code goes here >
-		case ‘whentorun’
-		   < case ‘whentorun’ code goes here >
-		case ‘description’
-		   < case ‘description’ code goes here >
-		case ‘summary’
-		   < case ‘summary’ code goes here >
 		case ‘report’
 		   < case ‘report’ code goes here >
 		case ‘doit’
@@ -65,22 +57,6 @@ The module should return the aap structure and a response string (resp). However
 
 The module is organized around a switch construct. A complete and proper aa module implements seven cases:
 
-	`domain`
-		the domain specifier. Currently, it appears that aa ignores this, and instead 
-		uses the domain specified in the xml header.
-
-	`whentorun`
-		This case is currently only defined in two modules 
-		(imcalc and tsdiffana). Its purpose remains unclear.
-
-	`description`
-		a terse description of functionality implemented by the module. aa seems to ignore this.
-		in favor of the ‘desc” entry in the header, which gets printed to the command window
-		when the module is invoked.
-
-	`summary`
-		a verbose description of functionality implemented by the module.
-
 	`report`
 		implements functionality (if any) specific to report generation.
 
@@ -90,8 +66,6 @@ The module is organized around a switch construct. A complete and proper aa modu
 	`checkrequirements`
 		code that is run at the beginning of an analysis to check requirements
 
-
-Many modules in the current aa distribution only implement the analysis section (case `doit`) and leave some or most  of the other cases as empty placeholders. The aa engine appears to give preference to the value of these parameters if they are defined in the xml header. Note `domain` and `description` must be specified in the module’s header file regardless of whether they appear in the mfile or aa will crash .
 
 _The `doit` Case_
 
