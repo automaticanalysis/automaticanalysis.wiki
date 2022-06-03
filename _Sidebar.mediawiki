@@ -1,7 +1,6 @@
 Contents
 * [[Home|Home]]
 * [[Tutorial|Tutorial Introduction]]
-* [[FAQ|Frequently Asked Questions]]
 * [[Getting-Started|Installation]]
 * [[Parameter-File-Setup|Parameter File Setup]]
 * [[Reference---Pipeline-Specification|Pipeline Specification]]
@@ -12,6 +11,7 @@ Contents
 * [[Connecting Pipelines|Connecting Pipelines]]
 * [[Parallel|Cluster Processing]]
 * [[Diffusion|Diffusion Analysis]]
+* [[FAQ|A.0 - Frequently Asked Questions]]
 * [[Command-Reference|A.1 - aap Struct Fields]]
 * [[Module-Reference|A.2 - Module List]]
 * [[Example-Scripts|A.3 - Example Scripts]]
