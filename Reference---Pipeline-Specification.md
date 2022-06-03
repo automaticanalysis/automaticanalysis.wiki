@@ -8,7 +8,8 @@ This reference page demonstrates a minimal sample pipeline specification. See th
 
 The tasklist is an XML specification of the pipeline. The entries are selected from a collection of aa "modules", each of which implements a specific processing task. A module name begins with the prefix _aamod__ followed by a name intended to describe the function of the module. Most modules have parameters or an input or output which you may need to be customized -- this can be done either in the userscript or tasklist (see FAQ: How do I change a module parameter? and FAQ: How (and why) do I rename a stream?). 
 
-There are currently over 200 modules offered by aa. See the sidebar links for a list.
+There are currently over 200 modules offered by aa. See this [sidebar link](https://github.com/automaticanalysis/automaticanalysis/wiki/Module-reference
+) for a list.
 
 ### The Userscript
 
@@ -66,4 +67,4 @@ You run the analysis by executing the userscript from within Matlab.
 
 Although the example shown here is somewhat artificial -- you will typically customize module options and define a statistical model in your analysis -- it is a proper and complete specification of a fMRI preprocessing pipeline in aa.  
 
-See links in the sidebar for a list of example scripts included in the code distribution, as well as a tutorial introduction to implementing a complete fMRI pipeline in aa.
+See [this link](https://github.com/automaticanalysis/automaticanalysis/wiki/Example-Scripts) in the sidebar for a list of example scripts included in the code distribution, as well as a tutorial introduction to implementing a complete fMRI pipeline in aa.
