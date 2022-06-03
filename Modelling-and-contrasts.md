@@ -162,4 +162,4 @@ In a second-level model, aa automatically generates a "T > 0" activation map, a 
 where CNAME is the contrast name and VIEW is overlay_0, overlay_1, or overlay_2 for collections of axial, sagittal, coronal, or axial sections, and render for the standard SPM six-view surface render. The map data are written to the named contrast directory under group_stats. The thresholded maps are saved as thrF_0001.nii, thrT_0002.nii, and thrT_0003.nii. The corresponding unthresholded maps (copied or linked from aamod_secondlevel_contrast) are spmF_0001.nii, spmT_0002.nii, and spmT_0003.nii.
 
 
-For additional information on modeling, see the [Tutorial Introduction](https://github.com/automaticanalysis/automaticanalysis/wiki/Tutorial).
+For additional information on modeling, see the [aa Tutorial Introduction](https://github.com/automaticanalysis/automaticanalysis/wiki/Tutorial).
