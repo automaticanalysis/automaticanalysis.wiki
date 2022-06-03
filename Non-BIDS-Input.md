@@ -123,7 +123,7 @@ A DICOM file includes header information that aa requires to read the data. Howe
 
 Processing of structural input uses aamod_get_dicom_structural followed by aamod_convert_structural, with analogous modules appearing for the functional data. These read the DICOM data and convert it to NifTi. The remainder of the tasklist is identical whether using DICOM, NifTi, or BIDS input.
 
-FYI: Modules are provided for structural, t2, epi, diffusion, fieldmap, and special series DICOM input. See the files aamod_get_dicom_*.m/xml and aamod_convert_*.m/xml in the code distribution.
+FYI: Modules are provided for structural, t2, epi, diffusion, fieldmap, and special series DICOM input. See the files aamod_get_dicom_XXX.m/xml and aamod_convert_XXX.m/xml in the code distribution.
 
 _Using aas_addsubject with DICOM files_
 
