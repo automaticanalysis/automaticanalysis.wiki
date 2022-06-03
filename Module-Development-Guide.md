@@ -1,10 +1,10 @@
 ### Introduction
 
-Automatic Analysis can be extended by creating modules that implement custom functionality. Module creation is not difficult, but the process is not well documented in the aa distribution. The purpose of this document is to describe module creation in detail so that users may more easily implement their own custom analysis tools should the need arise. The coverage is not comprehensive; rather, the goal is to explain the coding practices and options that are most commonly used. 
+Automatic Analysis can be extended by creating modules that implement custom functionality. Although a module is basically a standard Matlab mfile and an associated xml header, some specialized coding is required to interact with the scheduler and other aa internals. The purpose of this document is to describe module creation in sufficient detail so that users may implement their own extensions should the need arise.
 
 Before creating a new module, you should thoroughly review the current contents of the aa distribution, as replication of functionality should be kept to a minimum. Analysis modules are located in the aa_modules directory. Useful utilities may also be found in the `aa_tools`, `external`, and `extrafunctions` directories.
 
-_Terminology_: In this document, the code you create to implement new functionality (typically an mfile/xml header pair) will be called the _module_. The term _script_ (or _userscript_) will refer to the mfile created by an end user which makes use of your new module (as well as other modules ) in an analysis. The xml file created by the user (technically, the modules listed therein) is called the tasklist.
+_Terminology_: In this document, the code you create to implement new functionality (typically an mfile/xml header pair) will be called the _module_. The term _script_ (or _userscript_) will refer to the mfile created by an end user which makes use of your new module (as well as other modules ) in an analysis. The xml file created by the user (technically, the modules listed therein) is called the _tasklist_.
 
 **1. The aa Module**
 
