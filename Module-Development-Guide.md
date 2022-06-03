@@ -1,6 +1,6 @@
 ### Introduction
 
-Automatic Analysis can be extended by creating modules that implement custom functionality. Although a module is basically a standard Matlab mfile and an associated xml header, some specialized coding is required to interact with the scheduler and other aa internals. The purpose of this document is to describe module creation in sufficient detail so that users may implement their own extensions should the need arise.
+Automatic Analysis can be extended by adding modules that implement custom functionality. Although a module is nothing more than a standard Matlab mfile function and an associated XML header, some specialized coding is required to properly interact with the scheduler and other aa internals. The purpose of this document is to describe module creation in sufficient detail so that users may implement their own extensions should the need arise.
 
 Before creating a new module, you should thoroughly review the current contents of the aa distribution, as replication of functionality should be kept to a minimum. Analysis modules are located in the aa_modules directory. Useful utilities may also be found in the `aa_tools`, `external`, and `extrafunctions` directories.
 
