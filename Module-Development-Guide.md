@@ -1,6 +1,6 @@
 ### Introduction
 
-Automatic Analysis can be extended by adding modules that implement custom functionality. Although a module is nothing more than a standard Matlab mfile function and an associated XML header, some specialized coding is required to properly interact with the scheduler and other aa internals. The purpose of this document is to describe module creation in sufficient detail so that users may implement their own extensions should the need arise.
+Automatic Analysis can be extended by adding modules that implement custom functionality. Although a module is really nothing more than a Matlab function, some specialized coding is required in order to properly interact with the scheduler and other aa internals. The purpose of this document is to describe module creation in sufficient detail so that users may implement their own extensions should the need arise.
 
 Before creating a new module, you should thoroughly review the current contents of the aa distribution, as replication of functionality should be kept to a minimum. Analysis modules are located in the aa_modules directory. Useful utilities may also be found in the `aa_tools`, `external`, and `extrafunctions` directories.
 
@@ -8,7 +8,7 @@ _Terminology_: In this document, the code you create to implement new functional
 
 **1. The aa Module**
 
-An aa module consists of two files: 1) a Matlab mfile and 2) an associated xml header. These have the same name, but a different extension (.m and .xml, respectively). Occasionally, a new module is implemented by reusing an existing mfile in the distribution and creating a new header for it (see the `mfile_alias` attribute described in Section 1.2). However, you will usually create both. The files should be placed in the aa_modules directory of the aa distribution. If you wish to make your module available to the aa user base, it can be uploaded to GitHub distribution. Contact a member of the aa development team for additional information. 
+An aa module consists of two files: 1) a Matlab mfile and 2) an associated xml header. These have the same name, but a different extension (.m and .xml, respectively). Occasionally, a new module is implemented by reusing an existing mfile in the distribution and creating a new header for it (see the `mfile_alias` attribute described in Section 1.2). However, you will usually create both. The files should be placed in the aa_modules directory of the aa distribution. If you wish to make your module available to the aa userbase, you can fork the aa repo and open a pull request that includes your new code.
 
 Your module is not called directly from a user’s mfile script. Rather, a user accesses your module’s functionality by including its name in their analysis tasklist. The _aa engine_ is responsible for parsing the tasklist, and locating and calling the mfile function associated with each module listed in the tasklist, in the proper sequence and with the proper input arguments. This arrangement introduces coding practices peculiar to aa development. To explain these, it’s necessary to introduce the module domain, the _module working directory_, and the concept of _streams_.
 
