@@ -33,7 +33,7 @@ Multiple modules are run simultaneously where possible. Within a module, there i
 
 Most processing stages wait for the previous stage to complete before executing. However, some stages can execute before this. For example, realignment and tsdiffana can both execute together as soon as the dicom-to-nifti conversion of the EPIs is complete.
 
-In aa version 4, the order of parallel processing, and which items may execute simultaneously, is calculated using the data streams. Where one module takes data from another, it must wait for it to complete. Otherwise, there is no interaction, and no need for it to wait.
+The order of parallel processing, and which items may execute simultaneously, is calculated by aa using the data streams. Where one module takes data from another, it must wait for it to complete. Otherwise, there is no interaction, and no need for it to wait.
 
 You no need to specify "tobecompletedfirst" fields in the XML or your user script, as each module automatically connects to the previous one that exported the relevant data type. Where you wish one set of code to execute before another, we recommend the use of branches in the XML (see "branched analyses").
 
