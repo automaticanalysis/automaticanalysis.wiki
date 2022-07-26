@@ -138,21 +138,21 @@ These files are used by the scheduler to associate a file in the module director
 
 The data dependencies defined in a tasklist as written sometimes require modification.
 
-By default, an input stream for a given module is taken from the closest module appearing previously in the tasklist that generates the stream as an output. For example, aamod_segmentation_multichan uses the structural stream from aamod_reorienttomiddle_structural because that is the first module that precedes it in the pipeline that has the structural stream as an output. Sometimes this is not the correct choice. For example, on exit aamod_firstlevel_model replaces the epi stream with the model residuals. As such, the aa scheduler will assign the residuals as the epi input of any module appearing after aamod_firstlevel_model in the tasklist. This may be a correct assignment for some modules. However, for others -- a second instance of aamod_firstlevel_model, say -- you likely intended the epi input to be the processed functional data not the model residuals.
+By default, an input stream for a given module is taken from the closest module appearing previously in the tasklist that generates the stream as an output. For example, in the tutorial pipeline aamod_segment_structural uses the "structural" stream from aamod_reorienttomiddle_structural because that is the first module that precedes it in the pipeline that has a structural stream as an output. Sometimes this is not the correct choice. A common case arises when multiple instances of aamod_firstlevel_model appear in a tasklist. On exit, aamod_firstlevel_model replaces the "epi" stream with the model residuals. As such, the aa scheduler will assign the _residuals_ as the "epi" input of any module appearing after aamod_firstlevel_model in the tasklist that takes this stream as an input. This may be a correct assignment for some modules. However, for others -- a second instance of aamod_firstlevel_model, say -- you likely intended the "epi" input to be the processed functional data, not the model residuals.
 
-Fortunately, it is possible to customize stream assignment in the userscript using aas_renamestream. Take as an example the above case of a second instance of aamod_firstlevel_model appearing  in the tasklist. We need to explicitly assign its epi input. This is done as follows:
+Fortunately, it is possible to customize stream assignment in the userscript using _aas_renamestream_. Take as an example the above case of a second instance of aamod_firstlevel_model appearing  in the tasklist. We need to explicitly assign its "epi" input. This is done as follows:
 
 	aap = aas_renamestream(aap,'aamod_firstlevel_model_00002','epi','aamod_smooth_00001.epi');
 
-The passed parameters are the aap struct, the module which requires stream renaming, the name of the stream to be renamed, and the new source of the stream. Here we assume smoothing was the final operation applied to the functional data prior to modeling. The syntax used to identify the stream output by a specific module is modulename.streamname. The module name must include its numerical identifier suffix.
+The passed parameters are the aap struct, the module which requires stream renaming, the name of the stream to be renamed, and the new source of the stream. Here we assume smoothing was the final operation applied to the functional data prior to modeling. As shown here, the syntax used to identify the stream output by a specific module is _modulename.streamname_. Note the module names must include the numerical identifier suffix.
 
-FYI: You rename output streams by including an 'output' tag as the final parameter passed to aas_renamestream. However, input stream renaming is generally more common.
+FYI: You rename output streams by including an 'output' tag as the final parameter passed to _aas_renamestream_. However, input stream renaming is generally more common.
 
 FYI: You can determine if a stream is renameable by the appearance of an isrenameable modifier on the stream name in the module header.
 
 Placeholder Streams
 
-Stream renaming is also used in modules that define a generic placeholder stream with an expectation that the proper stream name will be passed to the module at runtime. For example, the module aamod_LI_firstlevel implements a placeholder input stream (literally named "placeholder") because we may want to perform a lateralization analysis on different kinds of inputs. The selection is made in the userscript. For example:
+Stream renaming is also used in modules that define a generic placeholder stream with an expectation that the proper stream name will be passed to the module at runtime. For example, the module aamod_LI_firstlevel implements a placeholder input stream (literally named "placeholder") because we may want to perform a lateralization analysis on different kinds of inputs. The selection is also made using aas_renamestream. For example:
 
 	aap = aas_renamestream(aap,'aamod_firstlevel_LI_00001','placeholder','firstlevel_spmts');
 
@@ -160,7 +160,7 @@ will analyze the first level t-map. However, we could have selected the beta map
 
 	aap = aas_renamestream(aap,'aamod_firstlevel_LI_00001','placeholder','firstlevel_betas');
 
-The appropriate choice depends on the analysis of interest.
+Note these examples do not explicitly identify a module for the input stream source. In such uses of aas_renamestream, the aa scheduler will apply the default rule for selecting the stream (i.e., the closest module appearing previously in the tasklist that generates firstlevel_spmts or firstlevel_betas).
 
 FYI: Some modules that implement a placeholder stream use a standard default name such as epi or structural. This allows the module to be used as-is if the placeholder happens to be the stream you want to process while retaining the option to reassign the stream if it is not.
 
