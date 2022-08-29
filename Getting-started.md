@@ -8,7 +8,7 @@ If you do not have git installed, visit https://github.com/automaticanalysis/aut
 
 ### Other required software
 
-Basic analysis using aa only requires SPM. You can download SPM from the developer website: http://www.fil.ion.ucl.ac.uk/spm/software
+Basic analysis using aa only requires [MATLAB](https://uk.mathworks.com/products/matlab.html?s_tid=FX_PR_info), the [Image Processing](https://uk.mathworks.com/products/image.html?s_tid=FX_PR_info), the [Parallel Computing](https://uk.mathworks.com/products/parallel-computing.html?s_tid=FX_PR_info) and the [Statistics and Machine Learning](https://uk.mathworks.com/products/statistics.html?s_tid=FX_PR_info) toolboxes, and [SPM](http://www.fil.ion.ucl.ac.uk/spm/software).
 
 Some types of aa analysis requires other packages such as FSL, Freesurfer, or a third-party SPM toolbox such as CONN or WDS. You will need to install these packages separately to use this functionality.
 
