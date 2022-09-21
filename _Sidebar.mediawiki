@@ -13,7 +13,7 @@ Contents
 * [[Diffusion|Diffusion Analysis]]
 * [[FAQ|A.0 - Frequently Asked Questions]]
 * [[Command-Reference|A.1 - aap Struct Fields]]
-* [[Module-Reference|A.2 - Module List]]
+* [[Module-List|A.2 - Module List]]
 * [[Example-Scripts|A.3 - Example Scripts]]
 * [[Supported-Third-Party-Software| A.4  - Integrated Third Party Tools]]
 * [[Module-Development-Guide| A.5  - Module Development Guide]]
