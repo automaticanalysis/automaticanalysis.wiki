@@ -298,7 +298,7 @@ Imaging analysis is a disk hog and aa is no exception: it generates multiple cop
 
 As an alternative to garbage collection, some aa users prefer to monitor disk usage manually and delete old or unused analysis results as needed.
 
-* due to arcane programming reasons, aa uses hard links by default. These appear to be file duplicates (the only way is identify a hard link is to examine the file inode number) but in fact no additional disk space is consumed. Hard links are known to create problems on some filesystems; you may opt out of hardlinks by setting the parameter aap.options.hardlinks to false (0).
+\* due to arcane programming reasons, aa uses hard links by default. These appear to be file duplicates (the only way is identify a hard link is to examine the file inode number) but in fact no additional disk space is consumed. Hard links are known to create problems on some filesystems; you may opt out of hardlinks by setting the parameter aap.options.hardlinks to false (0).
 
 
 ### What is stored in my home aa directory?
